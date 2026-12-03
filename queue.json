@@ -1,13 +1,13 @@
 {
-  "id": "2026-11-26-weekly",
-  "checked_at": "2026-11-26T11:02:43+09:00",
-  "window_start_date": "2026-11-19",
+  "id": "2026-12-03-weekly",
+  "checked_at": "2026-12-03T11:07:21+09:00",
+  "window_start_date": "2026-11-26",
   "publication_mode": "grouped_by_category",
   "source_checks": [
     {
       "url": "https://openai.com/news/",
       "status": "checked",
-      "notes": "Official news index, RSS and ChatGPT release notes reviewed; academic research findings and customer stories excluded."
+      "notes": "News index, RSS and release notes reviewed. Partnership releases consolidated with corresponding release notes. Standards proposal/research papers/customer stories excluded; no user-facing policy change established."
     },
     {
       "url": "https://www.anthropic.com/news",
@@ -24,7 +24,7 @@
     {
       "url": "https://ai.meta.com/blog/",
       "status": "checked",
-      "notes": "Supplemental Meta Newsroom reviewed; two UK launch pages consolidated into one event."
+      "notes": "AI blog plus Meta Newsroom reviewed; Dating original distinguishes planned voice from shipped memory."
     },
     {
       "url": "https://higgsfield.ai/creator-hub/changelog",
@@ -53,302 +53,345 @@
     {
       "url": "https://lumalabs.ai/news",
       "status": "checked",
-      "notes": "Brand Kit original retrieved successfully via official .md endpoint after web tool retrieval failure."
+      "notes": "Recent Nov28 posts are comparison/how-to articles; latest actual product release Nov25 already published."
     },
     {
       "url": "https://www.midjourney.com/updates",
       "status": "failed",
-      "reason": "Official updates page returned no readable content; retain checkpoint."
+      "reason": "Official updates page returned zero readable lines; checkpoint retained."
     }
   ],
   "skipped_categories": [
     {
-      "category": "음악",
-      "reason": "Suno·Udio 등 확인한 공식 발표에서 마지막 확인 이후 선정할 주요 음악 기능 출시·정책 변경이 없습니다."
+      "category": "영상",
+      "reason": "확인한 공식 원문에서 마지막 확인 이후 선정할 주요 영상 생성·편집 출시가 없습니다. Seed Audio는 음악·음향 분야에 묶었습니다."
     }
   ],
   "items": [
     {
-      "event_id": "openai-gpt-6-2-astra-sol",
-      "revision": "chat-rollout-2026-11-23",
-      "category": "종합",
-      "announced_on": "2026-11-23",
-      "headline": "GPT-6.2, 일반 Chat 탭으로 확대",
-      "bullets": [
-        "일상 대화에 맞춘 GPT-6.2 Sol 기반 버전을 제공합니다.",
-        "OpenAI는 이미지 이해·복잡한 지시 이행·웹 검색을 개선했다고 설명했습니다.",
-        "이번 배포로 Work·Codex의 모델이 바뀌지는 않습니다."
-      ],
-      "conditions": "전 세계 Plus·Pro·Business·Enterprise에 순차 제공하며 Enterprise는 관리자 설정을 따릅니다.",
-      "evidence": "Nov 23 release note states Chat-tuned Sol variant, global paid tiers and unchanged Work/Codex. Reconciled against Nov 17 launch in article 34.",
-      "sources": [
-        {
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "label": "OpenAI — 11월 23일 GPT-6.2 Chat",
-          "entry": "2026-11-23 GPT-6.2 now in chat"
-        }
-      ],
-      "change": "지난 글에서는 Work·Codex·API 출시를 다뤘습니다. 이번 변경은 일반 Chat 탭으로의 제공 확대입니다.",
-      "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/34"
-    },
-    {
-      "event_id": "openai-space-plus-2026-11-20",
+      "event_id": "openai-dots-expanded-access-2026-12-02",
       "revision": "launch",
       "category": "종합",
-      "announced_on": "2026-11-20",
-      "headline": "ChatGPT Space, Plus로 제공 확대",
+      "announced_on": "2026-12-02",
+      "headline": "ChatGPT dots, Plus 확대와 활동 보기 추가",
       "bullets": [
-        "대화로 페이지·발표자료를 만들고 공동 편집합니다.",
-        "연결 앱에 따라 콘텐츠가 자동 갱신되도록 설정할 수 있습니다.",
-        "사이드바에서 Library를 대신해 파일·이미지 등을 모읍니다."
+        "대화 사이에도 맡긴 일을 이어가는 개인 에이전트의 제공 범위를 넓혔습니다.",
+        "활동 보기에서 진행 중인 일·완료 결과·지속 확인 작업을 볼 수 있습니다.",
+        "Plus·Pro·Business에는 일시적으로 확대된 사용량을 제공합니다."
       ],
-      "conditions": "전 세계 18세 이상 Plus에 순차 제공합니다. 공유 자료는 Space 접근권이 있는 유료 계정의 로그인과 열람 권한이 필요하며, Free 열람·공개 링크는 지원하지 않습니다.",
-      "evidence": "Nov 20 original: 18+ Plus global rollout, collaboration and auto updates; Free/public-link restrictions explicit.",
+      "conditions": "지원 지역의 18세 이상 Plus 및 EEA·영국·스위스의 18세 이상 Pro로 확대합니다. Enterprise는 2027년 1월 13일까지 추가 요금 없이 체험하고 1월 14일부터 과금합니다. dot이 시작한 Work·Codex 작업은 기존 사용량·요금 규칙을 따릅니다.",
       "sources": [
         {
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "label": "OpenAI — 11월 20일 Space",
-          "entry": "2026-11-20 Space Plus"
-        }
-      ]
-    },
-    {
-      "event_id": "meta-muse-uk-2026-11-23",
-      "revision": "launch",
-      "category": "종합",
-      "announced_on": "2026-11-23",
-      "headline": "Meta Muse, 영국 서비스 출시",
-      "bullets": [
-        "연결 앱과 웹사이트에서 일정·쇼핑·여행 등의 작업을 진행하는 개인 에이전트를 출시했습니다.",
-        "이메일 전송·구매 등 민감한 행동에는 이용자의 승인이 필요합니다.",
-        "비밀번호·결제 정보를 모델에 노출하지 않고, 대화 내용을 Meta 광고 시스템에 공유하지 않는다고 설명했습니다."
-      ],
-      "conditions": "영국의 18세 이상 이용자에게 iOS·Android·웹·WhatsApp에서 제공합니다. 기본 이용은 무료이며 사용량을 늘리는 선택형 구독이 있습니다. AI 개선용 상호작용 사용 설정은 기본 켜짐이며 설정에서 끌 수 있습니다.",
-      "evidence": "Both Nov 23 official pages checked; launch page updated Nov 24. Consolidated availability and separate controls explanation, including opt-out training setting.",
-      "sources": [
-        {
-          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-          "label": "Meta — 영국 출시 안내"
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "label": "OpenAI — dots 제공 확대"
         },
         {
-          "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
-          "label": "Meta — 영국 출시와 이용자 통제"
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Dots availability",
+          "entry": "2026-12-02 Dots availability"
         }
-      ]
+      ],
+      "evidence": "Dec 2 official product article and release note consolidated. Supported-region/18+ qualification from help; Activity, temporary usage extension and Enterprise Jan13/14 billing from original. Wallet and mobile details not duplicated here."
+    },
+    {
+      "event_id": "google-gemini-4-live-translate-2026-12-02",
+      "revision": "launch",
+      "category": "종합",
+      "announced_on": "2026-12-02",
+      "headline": "Gemini 4 Live·Live Translate, 실시간 음성·번역 강화",
+      "bullets": [
+        "Google은 Live의 첫 음성 응답 지연을 이전 세대 대비 3분의 1 이하로 줄였다고 발표했습니다.",
+        "Live Translate는 70개 이상 언어와 자동 에코 감소를 지원합니다.",
+        "개발자용 음성 2,000개 이상과 Live의 화면·카메라 변화 감지 기능을 추가했습니다.",
+        "Gemini 앱에는 한국 등 지역 억양을 반영한 음성을 추가했습니다."
+      ],
+      "conditions": "두 모델은 AI Studio·Live API에 순차 제공됩니다. Live는 Gemini 앱·Antigravity에서 이용 가능하며, Translate는 번역·Meet에 배포 중입니다. 음성 복제는 Gemini API Tier 3와 음성 동의 확인이 필요하고, 능동 영상 감지는 Live API에서 미리보기입니다.",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "label": "Google — Gemini 4 Live·Live Translate"
+        }
+      ],
+      "evidence": "Dec2 original body (not generated summary): 3x initial audio,70+ languages,2000 voices, Tier3 consent, proactive video preview, rollout surfaces.",
+      "outlook": "Search Live 확대는 앞으로 수주에 걸쳐 진행하며, Gemini 탑재 안경은 12월 10일 출시 예정이라고 밝혔습니다."
     },
     {
       "event_id": "openai-mobile-redesign-2026-11-19",
+      "revision": "expanded-plans-2026-12-02",
+      "category": "종합",
+      "announced_on": "2026-12-02",
+      "headline": "ChatGPT 모바일 개편, Plus·Business로 확대",
+      "bullets": [
+        "Plus·Pro·Business로 순차 배포합니다.",
+        "자주 쓰는 기능을 탭 바에 고정합니다.",
+        "More 탭에서 다른 기능을 찾습니다."
+      ],
+      "conditions": "iPhone Duo도 포함합니다. 이번 기록에는 국가별 제외 목록이 없습니다.",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Updated mobile experience",
+          "entry": "2026-12-02 Updated mobile experience"
+        }
+      ],
+      "evidence": "Dec2 help expands plan coverage; no assertion that prior Korea exclusion is lifted.",
+      "change": "11월의 Pro·일부 Plus 중심 배포에서 대상 요금제를 확대했습니다.",
+      "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/39"
+    },
+    {
+      "event_id": "openai-1password-work-dots-2026-12-02",
       "revision": "launch",
       "category": "종합",
-      "announced_on": "2026-11-19",
-      "headline": "ChatGPT 모바일, 탭 구성 개편",
+      "announced_on": "2026-12-02",
+      "headline": "ChatGPT Work·dots, 1Password 로그인 연동",
       "bullets": [
-        "dot 전용 탭을 추가합니다.",
-        "Codex·Projects·Images 등을 탭 바에 고정할 수 있습니다.",
-        "설정에 새 디자인 항목이 표시되면 전환할 수 있습니다."
+        "저장된 로그인을 선택해 승인합니다.",
+        "비밀번호는 모델에 표시되지 않습니다.",
+        "설정에서 연결을 해제할 수 있습니다."
       ],
-      "conditions": "18세 이상 Pro와 일부 적격 Plus부터 순차 적용합니다. 한국·영국·스위스·EEA는 이번 배포에서 제외됩니다.",
-      "evidence": "Nov 19 date-only boundary included and history checked; explicit Korea/UK/Swiss/EEA exclusions preserved.",
+      "conditions": "Work는 Plus·Pro·Business 대상입니다. 1password.com의 개인 계정을 연결하며, dot에서도 로그인 요청 시 이용합니다.",
       "sources": [
         {
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "label": "OpenAI — 11월 19일 모바일 개편",
-          "entry": "2026-11-19 New mobile experience"
-        }
-      ]
-    },
-    {
-      "event_id": "higgsfield-magi-2-2026-11-24",
-      "revision": "launch",
-      "category": "영상",
-      "announced_on": "2026-11-24",
-      "headline": "Higgsfield, 영상·음향 생성 MAGI-2 도입",
-      "bullets": [
-        "Sand.ai 모델로 영상과 소리를 함께 생성합니다.",
-        "4~30초, 1080p·25fps 출력을 지원합니다.",
-        "이미지·영상·음성 참조와 시작·끝 프레임을 활용합니다."
-      ],
-      "conditions": "Higgsfield 우선 제공 발표입니다. 구독·지역·요금은 명시되지 않았습니다.",
-      "evidence": "Nov 24 entry: exclusive first access, synchronized sound, 4–30 sec 1080p 25fps; no plan/geography stated.",
-      "sources": [
-        {
-          "url": "https://higgsfield.ai/creator-hub/changelog",
-          "label": "Higgsfield — 11월 24일 MAGI-2",
-          "entry": "2026-11-24 MAGI-2"
-        }
-      ]
-    },
-    {
-      "event_id": "higgsfield-editing-room-2026-11-20",
-      "revision": "launch",
-      "category": "영상",
-      "announced_on": "2026-11-20",
-      "headline": "Higgsfield Editing Room, 구간별 영상 편집",
-      "bullets": [
-        "업로드 영상의 선택 구간에서 인물·장소·각도를 바꿉니다.",
-        "카메라 이동·조명·브러시 편집을 지원합니다.",
-        "수정을 누적하고 원본과 비교해 내보냅니다."
-      ],
-      "conditions": "Editing Room에서 이용합니다. 구독·지역·요금은 발표에 없습니다.",
-      "evidence": "Nov 20 original: selected moment edits stack; swap, camera, relight, brush and comparison views.",
-      "sources": [
-        {
-          "url": "https://higgsfield.ai/creator-hub/changelog",
-          "label": "Higgsfield — 11월 20일 Editing Room",
-          "entry": "2026-11-20 Editing Room"
-        }
-      ]
-    },
-    {
-      "event_id": "higgsfield-property-studio-2026-11-19",
-      "revision": "launch",
-      "category": "영상",
-      "announced_on": "2026-11-19",
-      "headline": "Higgsfield Property Studio, 평면도를 투어 영상으로",
-      "bullets": [
-        "평면도에서 방을 인식해 가구가 배치된 3D 공간을 만듭니다.",
-        "공간별 대본과 내레이션을 구성합니다.",
-        "투어를 미리 보고 수정한 뒤 영상으로 생성합니다."
-      ],
-      "conditions": "부동산·인테리어용 시각화입니다. 최대 20개 참고 이미지를 지원하며 요금·지역은 명시하지 않았습니다.",
-      "evidence": "Nov 19 boundary date entry; plan-based visualization, 20 references, narrated tour.",
-      "sources": [
-        {
-          "url": "https://higgsfield.ai/creator-hub/changelog",
-          "label": "Higgsfield — 11월 19일 Property Studio",
-          "entry": "2026-11-19 Property Studio"
-        }
-      ]
-    },
-    {
-      "event_id": "ideogram-4-6-platform-launch-2026-11-19",
-      "revision": "launch",
-      "category": "이미지",
-      "announced_on": "2026-11-19",
-      "headline": "Ideogram 4.6, Runway·Higgsfield 도입",
-      "bullets": [
-        "텍스트·이미지 기반 생성과 정밀 편집을 제공합니다.",
-        "Runway는 마스크 편집과 2K·4K 출력을 안내했습니다.",
-        "Higgsfield는 최대 5개 참조와 단계별 편집을 지원합니다."
-      ],
-      "conditions": "Runway는 유료 요금제 대상입니다. Higgsfield의 Very low 품질은 2K로 제한됩니다. 플랫폼 도입 발표일 기준이며 지역·세부 요금은 명시하지 않았습니다.",
-      "evidence": "Nov 19 Runway and Higgsfield entries consolidated as one model integration event; distinct platform conditions retained.",
-      "sources": [
-        {
-          "url": "https://runway.com/changelog",
-          "label": "Runway — 11월 19일 Ideogram 4.6",
-          "entry": "2026-11-19 Ideogram 4.6"
-        },
-        {
-          "url": "https://higgsfield.ai/creator-hub/changelog",
-          "label": "Higgsfield — 11월 19일 Ideogram 4.6",
-          "entry": "2026-11-19 Ideogram 4.6"
-        }
-      ]
-    },
-    {
-      "event_id": "runway-minimax-h3-image-2026-11-20",
-      "revision": "launch",
-      "category": "이미지",
-      "announced_on": "2026-11-20",
-      "headline": "Runway, MiniMax H3 Image 추가",
-      "bullets": [
-        "새 이미지 모델 MiniMax H3 Image를 도입했습니다.",
-        "최대 16개의 참조 이미지를 지원합니다.",
-        "설정에서 highspeed 모드를 켜 더 빠른 생성을 선택할 수 있습니다."
-      ],
-      "conditions": "Runway 유료 요금제에서 제공합니다. 회사는 빠르고 저렴한 모델로 소개했지만, 해당 기록에는 구체적인 생성 요금·지역 제한을 적지 않았습니다.",
-      "evidence": "Nov 20 official changelog: Paid Plans, 16 references, highspeed toggle; avoid quantified price/speed claims.",
-      "sources": [
-        {
-          "url": "https://runway.com/changelog",
-          "label": "Runway — 11월 20일 MiniMax H3 Image",
-          "entry": "2026-11-20 Minimax H3 Image"
-        }
-      ]
-    },
-    {
-      "event_id": "luma-brand-kit-character-library-2026-11-25",
-      "revision": "launch",
-      "category": "이미지",
-      "announced_on": "2026-11-25",
-      "headline": "Luma, 브랜드 키트·캐릭터 라이브러리 출시",
-      "bullets": [
-        "로고·폰트·제품 자료를 브랜드 키트로 저장하고 보드에 연결합니다.",
-        "웹사이트 주소로 브랜드 가이드 초안을 만든 뒤 검토할 수 있습니다.",
-        "캐릭터의 얼굴·의상·표정 등을 저장하고 @ 참조로 이미지·영상 제작에 재사용합니다.",
-        "에이전트가 설정한 브랜드·캐릭터 기준과 생성물의 일치 여부를 평가한다고 설명했습니다."
-      ],
-      "conditions": "Luma의 모든 이용자에게 제공하며 Enterprise 전용이 아닙니다. 브랜드 키트 수에는 제한이 없다고 안내했습니다. 생성 비용과 지역별 조건은 원문에 명시되지 않았습니다.",
-      "evidence": "Nov 25 official original retrieved from .md via HTTPS; all users, unlimited brand kits, website draft and reusable Assets verified.",
-      "sources": [
-        {
-          "url": "https://lumalabs.ai/news/brand-kit-character-library",
-          "label": "Luma — Brand Kit and Character Library"
-        }
-      ]
-    },
-    {
-      "event_id": "openai-cisco-shirudo-2026-11-23",
-      "revision": "launch",
-      "category": "기타",
-      "announced_on": "2026-11-23",
-      "headline": "OpenAI·Cisco, Linux 보호 도구 Shirudo 공개",
-      "bullets": [
-        "패치를 적용하는 동안 실행 중인 Linux 시스템을 보호하는 오픈소스 런타임을 공개했습니다.",
-        "eBPF 기반 임시 보호 장치를 시험하고 운영자 승인 후 적용하도록 설계했습니다.",
-        "통제된 시험에서 Codex가 만든 보호 장치가 재시작 없이 공격을 차단했다고 설명했습니다."
-      ],
-      "conditions": "개발자·보안 연구자·운영자가 코드를 검토하고 시험할 수 있습니다. 런타임은 BSD 2-Clause, BPF 프로그램은 BSD·GPL 이중 라이선스입니다. 특정 시험 결과가 모든 취약점의 자동 차단을 보장하지는 않습니다.",
-      "evidence": "Nov 23 official release; open source runtime, operator approvals, scoped controlled test and licenses verified.",
-      "sources": [
-        {
-          "url": "https://openai.com/index/introducing-shirudo/",
-          "label": "OpenAI — Introducing Shirudo"
+          "label": "OpenAI — 1Password",
+          "entry": "2026-12-02 1Password"
         }
       ],
-      "outlook": "취약점 공개와 함께 검증된 보호 장치를 제공하는 체계를 목표로 하고 있습니다."
+      "evidence": "Dec2 help specifies personal 1password.com accounts and Work tiers."
     },
     {
-      "event_id": "google-mass-spec-skills-2026-11-25",
+      "event_id": "openai-chatgpt-gift-cards-2026-12-01",
       "revision": "launch",
-      "category": "기타",
-      "announced_on": "2026-11-25",
-      "headline": "Google Antigravity, 질량분석용 Skills 공개",
+      "category": "종합",
+      "announced_on": "2026-12-01",
+      "headline": "ChatGPT, 디지털 기프트카드 직접 구매",
       "bullets": [
-        "Gemini 추론과 질량분석 도구·공개 화학 데이터베이스를 결합합니다.",
-        "스펙트럼 검색·분자식 예측·후보 구조 검토를 한 작업 흐름으로 연결합니다.",
-        "화학자가 검토할 수 있도록 근거와 분석 결과를 정리합니다."
+        "금액·디자인을 골라 전송합니다.",
+        "수신자는 교환 페이지에서 등록합니다.",
+        "잔액은 적격 구독·크레딧 구매에 씁니다."
       ],
-      "conditions": "발표일부터 Antigravity 앱의 Mass Spec 플러그인을 설치해 이용합니다. Enterprise는 Google Cloud 계정으로 접근할 수 있습니다. 신규 분자나 유사 이성질체는 추가 측정·전문가 판단이 필요하며, 요금·지역은 본문에 명시되지 않았습니다.",
-      "evidence": "Nov 25 original; available-today installation and Enterprise access at closing; limitations on novel molecules and isomers explicitly retained.",
-      "sources": [
-        {
-          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "label": "Google DeepMind — Mass Spec Skills"
-        }
-      ]
-    },
-    {
-      "event_id": "openai-health-platform-expansion-2026-11-19",
-      "revision": "launch",
-      "category": "기타",
-      "announced_on": "2026-11-19",
-      "headline": "ChatGPT Health, Android·데스크톱 등으로 확대",
-      "bullets": [
-        "Android Health Connect 연동을 추가합니다.",
-        "데스크톱·dots·sites에서도 건강 정보를 활용합니다.",
-        "연결 정보에 따른 제안과 운동 기록용 사이트 제작을 지원합니다."
-      ],
-      "conditions": "미국 Free·Go·Plus·Pro에 순차 제공합니다. dots는 Pro 대상입니다.",
-      "evidence": "Nov 19 original specifies US tiers, gradual rollout and dots Pro restriction.",
+      "conditions": "미국 웹·데스크톱에 순차 제공하며 사용은 ChatGPT 웹 기준입니다.",
       "sources": [
         {
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "label": "OpenAI — 11월 19일 Health 확대",
-          "entry": "2026-11-19 Health on Android desktop dots sites"
+          "label": "OpenAI — Gift cards",
+          "entry": "2026-12-01 Gift cards"
         }
-      ]
+      ],
+      "evidence": "Dec1 help: US web/desktop rollout, eligible purchases on web."
+    },
+    {
+      "event_id": "openai-chatgpt-movie-search-2026-12-01",
+      "revision": "launch",
+      "category": "종합",
+      "announced_on": "2026-12-01",
+      "headline": "ChatGPT, 주변 영화·상영 시간 검색",
+      "bullets": [
+        "주변 상영작을 찾습니다.",
+        "극장·상영 시간을 비교합니다.",
+        "구매 링크를 열어 Fandango로 이동합니다."
+      ],
+      "conditions": "미국 Free·Go·Plus·비로그인에 순차 제공됩니다. ChatGPT가 티켓을 구매하거나 좌석을 예약하지는 않습니다.",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Movies and showtimes",
+          "entry": "2026-12-01 Movies and showtimes"
+        }
+      ],
+      "evidence": "Dec1 help specifies tiers and no purchase/reservation."
+    },
+    {
+      "event_id": "openai-chatgpt-live-events-2026-11-30",
+      "revision": "launch",
+      "category": "종합",
+      "announced_on": "2026-11-30",
+      "headline": "ChatGPT, 공연·스포츠 행사 검색",
+      "bullets": [
+        "도시·장소별 행사를 찾습니다.",
+        "콘서트·스포츠·코미디·연극을 지원합니다.",
+        "판매처 링크에서 구매를 진행합니다."
+      ],
+      "conditions": "미국 무료·유료 이용자에게 순차 제공하되 Teams·Business·Enterprise는 제외합니다. 검색만으로 예약되지 않습니다.",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Live events",
+          "entry": "2026-11-30 Live events"
+        }
+      ],
+      "evidence": "Nov30 help: US excluding Teams Business Enterprise; external purchase."
+    },
+    {
+      "event_id": "higgsfield-seedream-5-5-2026-11-09",
+      "revision": "4k-2026-11-26",
+      "category": "이미지",
+      "announced_on": "2026-11-26",
+      "headline": "Seedream 5.5, Higgsfield에서 4K 지원",
+      "bullets": [
+        "최대 출력 해상도를 4K로 확대했습니다.",
+        "기존 1K·1.5K·2K 옵션도 함께 제공합니다.",
+        "Image의 Seedream 5.5에서 Resolution을 4K로 선택합니다."
+      ],
+      "conditions": "Higgsfield의 해당 모델은 현재 미국에서 이용할 수 없습니다. 구체적인 요금은 발표에 없습니다.",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Seedream 5.5 4K",
+          "entry": "2026-11-26 Seedream 5.5 4K"
+        }
+      ],
+      "evidence": "Nov26 date-only boundary included; 4K and explicit US exclusion.",
+      "change": "지난 도입 소식 이후 출력 해상도 4K가 추가됐습니다.",
+      "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/25"
+    },
+    {
+      "event_id": "higgsfield-seed-audio-1-5-2026-11-30",
+      "revision": "launch",
+      "category": "음악",
+      "announced_on": "2026-11-30",
+      "headline": "Seed Audio 1.5, 대사·음악·효과음 함께 생성",
+      "bullets": [
+        "영상 입력에 맞춰 대사·음악·환경음·효과음을 생성합니다.",
+        "각 소리를 별도 트랙으로 내보내 편집할 수 있습니다.",
+        "음성·오디오 참조 최대 6개와 영상 1개를 지원합니다.",
+        "MP3·WAV·Opus 출력과 18개 언어 립싱크 더빙을 제공합니다."
+      ],
+      "conditions": "Higgsfield의 Audio에서 이용합니다. 출력은 1~4개 변형·8~48kHz이며 요금제·지역은 발표에 명시되지 않았습니다.",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Seed Audio 1.5",
+          "entry": "2026-11-30 Seed Audio 1.5"
+        }
+      ],
+      "evidence": "Nov30 changelog: video input, separated tracks attributed to ByteDance, limits,formats,dubbing18."
+    },
+    {
+      "event_id": "suno-holiday-remix-2026-12-02",
+      "revision": "launch",
+      "category": "음악",
+      "announced_on": "2026-12-02",
+      "headline": "Suno, 연말 명곡 40여 곡 리믹스 제공",
+      "bullets": [
+        "퍼블릭 도메인에 속하는 여러 언어의 시즌 음악 40곡 이상을 추가했습니다.",
+        "장르를 바꿔 커버하거나 가사를 수정·번역할 수 있습니다.",
+        "다른 곡과 섞거나 일부를 샘플링하고 구간을 편집할 수 있습니다."
+      ],
+      "conditions": "공식 목록에서 곡을 선택합니다. 이번 발표에는 요금제·지역별 조건이나 상업 이용 범위를 별도로 명시하지 않았습니다.",
+      "sources": [
+        {
+          "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+          "label": "Suno — Holiday Classics"
+        }
+      ],
+      "evidence": "Dec2 release of public-domain collection; not a blanket commercial-rights claim.",
+      "outlook": "아티스트가 참여에 동의하고 팬의 재창작에 따라 보상받는 환경을 파트너들과 만들겠다는 장기 방향을 제시했습니다."
+    },
+    {
+      "event_id": "openai-salesforce-workflows-2026-12-02",
+      "revision": "launch",
+      "category": "기타",
+      "announced_on": "2026-12-02",
+      "headline": "ChatGPT Salesforce 연동, 마케팅·견적 업무 확대",
+      "bullets": [
+        "Sales Cloud에서 영업 위험·회의 준비·후속 연락·기회 정보 변경안을 다룹니다.",
+        "Marketing Cloud로 캠페인 초안·성과 분석을 지원합니다.",
+        "Revenue Cloud의 상품·가격 정보로 견적을 만들고 Salesforce 승인 절차로 보냅니다.",
+        "음성 대화와 dots를 통해 지속 업무를 맡길 수 있습니다."
+      ],
+      "conditions": "강화된 플러그인은 베타입니다. 요금제·워크스페이스 설정에 따라 접근이 달라지며 관리자가 쓰기 도구를 통제합니다. Salesforce 계정 권한·업무 규칙·필수 승인이 유지되고 기록 변경안은 사용자가 확인합니다.",
+      "sources": [
+        {
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "label": "OpenAI — Salesforce 워크플로 확대"
+        }
+      ],
+      "evidence": "Dec2 original and help same announcement merged; beta, three clouds, workspace and record approval controls."
+    },
+    {
+      "event_id": "openai-gpt-6-cyber",
+      "revision": "aws-daybreak-2026-12-01",
+      "category": "기타",
+      "announced_on": "2026-12-01",
+      "headline": "OpenAI·AWS, Bedrock의 보안 모델·크레딧 확대",
+      "bullets": [
+        "적격 AWS 고객은 Daybreak Red의 GPT-6 Cyber와 Blue의 GPT-6 Sol·Luna로 방어를 점검할 수 있습니다.",
+        "필수 서비스 산업의 적격 고객에게 고객당 5만 달러, 총 최대 2,500만 달러 규모의 AWS 크레딧을 제공합니다.",
+        "고객 AWS 환경에서 함께 일하는 양사 엔지니어링 지원 프로그램도 발표했습니다."
+      ],
+      "conditions": "크레딧은 적격 Daybreak 모델에 적용되며 2027년 3월 31일 만료됩니다. 대상 조건을 충족해야 합니다.",
+      "sources": [
+        {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "label": "OpenAI — AWS re:Invent 협력 확대"
+        }
+      ],
+      "evidence": "Dec1 official: current GPT6 Cyber via Bedrock, credits exact eligibility/expiry. GPT6.2 Cyber future only.",
+      "change": "기존 GPT-6 Cyber 발표에 이어 AWS Bedrock 접근과 도입 지원 조건이 추가됐습니다.",
+      "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/15",
+      "outlook": "GPT-6.2 Cyber의 Bedrock 제공과 AWS Continuum·Daybreak 연동은 향후 계획으로 발표했습니다."
+    },
+    {
+      "event_id": "google-cellgemma-2026-12-01",
+      "revision": "launch",
+      "category": "기타",
+      "announced_on": "2026-12-01",
+      "headline": "Google CellGemma, 세포 반응 예측 모델 공개",
+      "bullets": [
+        "약물·면역 신호·유전자 변화 등에 대한 세포 반응을 예측합니다.",
+        "Gemma 4 E4B 기반으로 워크스테이션 GPU 한 대에서 실행하도록 설계했습니다.",
+        "암세포의 CAR T 반응을 높일 후보를 찾고 실험실에서 검증한 사례를 제시했습니다."
+      ],
+      "conditions": "Apache 2.0으로 공개하며 Hugging Face·Colab·AI Studio에서 제공합니다. 발표의 암세포 결과는 실험실 개념 검증이며 사람 대상 치료 효과를 입증한 결과가 아닙니다.",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "label": "Google — CellGemma"
+        }
+      ],
+      "evidence": "Dec1 original: open Apache2, E4B singleGPU, in-vitro proof of concept not clinical outcome."
+    },
+    {
+      "event_id": "google-antigravity-scientific-literature-2026-12-01",
+      "revision": "launch",
+      "category": "기타",
+      "announced_on": "2026-12-01",
+      "headline": "Antigravity, 논문 데이터 추출·인용 검증 도구",
+      "bullets": [
+        "Dataset Curator가 PDF·그림·보충 자료의 데이터를 출처와 연결해 모읍니다.",
+        "Citation Checker가 참고문헌의 존재와 인용 주장의 근거를 확인합니다.",
+        "Paper Finder는 공개 논문·그림·보충 자료 검색을 지원합니다."
+      ],
+      "conditions": "Antigravity의 Scientific Literature 플러그인에서 제공합니다. 확인 불충분한 주장은 연구자의 검토가 필요하며, 유료·로그인 장벽을 우회하지 않습니다. 별도 지역·요금 조건은 발표에 없습니다.",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "label": "Google DeepMind — Scientific Literature"
+        }
+      ],
+      "evidence": "Dec1 original launches two customizations; open-access retrieval and human judgement limitations explicit."
+    },
+    {
+      "event_id": "meta-dating-assistant-memory-2026-12-02",
+      "revision": "launch",
+      "category": "기타",
+      "announced_on": "2026-12-02",
+      "headline": "Meta AI 데이팅 도우미, 취향 퀴즈·장기 기억 추가",
+      "bullets": [
+        "생활 방식·관계 목표 퀴즈로 선호를 파악합니다.",
+        "대화에서 공유한 취향·맥락을 기억하며 설정에서 확인·수정할 수 있습니다.",
+        "Instagram 사진과 활동을 활용해 프로필·관심사를 구성하도록 지원합니다."
+      ],
+      "conditions": "Facebook Dating은 Facebook 앱 안의 무료 서비스로 미국 등 50개 이상 국가에서 제공합니다. AI 도우미의 미국·캐나다 이용을 언급하지만 이번 새 기능의 국가별 배포 목록은 제시하지 않았습니다.",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+          "label": "Meta — Dating 도우미 개선"
+        }
+      ],
+      "evidence": "Dec2 original body distinguishes now-memory/quizzes vs soon-voice; general Dating regions not conflated with AI rollout.",
+      "outlook": "AI 도우미와 음성으로 대화하는 기능은 곧 제공할 예정이라고 밝혔습니다."
     }
   ]
 }
