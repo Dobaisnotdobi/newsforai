@@ -2434,7 +2434,40 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-03-weekly",
+      "category": "이미지",
+      "title": "🎨 이미지 AI 뉴스레터 — Seedream 5.5, Higgsfield에서 4K 지원",
+      "items": [
+        {
+          "event_id": "higgsfield-seedream-5-5-2026-11-09",
+          "revision": "4k-2026-11-26",
+          "category": "이미지",
+          "announced_on": "2026-11-26",
+          "headline": "Seedream 5.5, Higgsfield에서 4K 지원",
+          "bullets": [
+            "최대 출력 해상도를 4K로 확대했습니다.",
+            "기존 1K·1.5K·2K 옵션도 함께 제공합니다.",
+            "Image의 Seedream 5.5에서 Resolution을 4K로 선택합니다."
+          ],
+          "conditions": "Higgsfield의 해당 모델은 현재 미국에서 이용할 수 없습니다. 구체적인 요금은 발표에 없습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Seedream 5.5 4K",
+              "entry": "2026-11-26 Seedream 5.5 4K"
+            }
+          ],
+          "evidence": "Nov26 date-only boundary included; 4K and explicit US exclusion.",
+          "change": "지난 도입 소식 이후 출력 해상도 4K가 추가됐습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/25"
+        }
+      ],
+      "started_at": "2026-12-03T11:10:25.169735+09:00",
+      "body_sha256": "64412e7ced88ddd0fba1ac005e464b313f7ae63badd326e684508f5ffa10338d"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
