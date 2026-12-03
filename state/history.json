@@ -872,6 +872,19 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "higgsfield-seedream-5-5-2026-11-09",
+      "revision": "4k-2026-11-26",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Seedream 5.5 4K",
+          "entry": "2026-11-26 Seedream 5.5 4K"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/47"
     }
   ],
   "publications": [
@@ -2432,9 +2445,7 @@
       "confirmed_at": "2026-12-03T11:10:07.221556+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-03-weekly",
       "category": "이미지",
@@ -2465,9 +2476,16 @@
         }
       ],
       "started_at": "2026-12-03T11:10:25.169735+09:00",
-      "body_sha256": "64412e7ced88ddd0fba1ac005e464b313f7ae63badd326e684508f5ffa10338d"
+      "body_sha256": "64412e7ced88ddd0fba1ac005e464b313f7ae63badd326e684508f5ffa10338d",
+      "article_id": "47",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/47",
+      "posted_at": "2026-12-03T11:10:27.844616+09:00",
+      "confirmed_at": "2026-12-03T11:10:27.844631+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
