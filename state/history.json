@@ -912,6 +912,76 @@
         "https://suno.com/blog/remix-the-holiday-classics-on-suno"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/48"
+    },
+    {
+      "event_id": "openai-salesforce-workflows-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "label": "OpenAI — Salesforce 워크플로 확대"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/expanding-our-salesforce-partnership"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
+    },
+    {
+      "event_id": "openai-gpt-6-cyber",
+      "revision": "aws-daybreak-2026-12-01",
+      "sources": [
+        {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "label": "OpenAI — AWS re:Invent 협력 확대"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/openai-aws-reinvent-2026"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
+    },
+    {
+      "event_id": "google-cellgemma-2026-12-01",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "label": "Google — CellGemma"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
+    },
+    {
+      "event_id": "google-antigravity-scientific-literature-2026-12-01",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "label": "Google DeepMind — Scientific Literature"
+        }
+      ],
+      "article_source_aliases": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
+    },
+    {
+      "event_id": "meta-dating-assistant-memory-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+          "label": "Meta — Dating 도우미 개선"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
     }
   ],
   "publications": [
@@ -2568,9 +2638,7 @@
       "confirmed_at": "2026-12-03T11:10:48.366990+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-03-weekly",
       "category": "기타",
@@ -2683,9 +2751,16 @@
         }
       ],
       "started_at": "2026-12-03T11:11:06.623809+09:00",
-      "body_sha256": "6c4ab5031ca5fd3c7e3123c1c2e93d5c498821b2582bcae0c80cd55b235bc4b5"
+      "body_sha256": "6c4ab5031ca5fd3c7e3123c1c2e93d5c498821b2582bcae0c80cd55b235bc4b5",
+      "article_id": "49",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49",
+      "posted_at": "2026-12-03T11:11:09.715208+09:00",
+      "confirmed_at": "2026-12-03T11:11:09.715224+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
