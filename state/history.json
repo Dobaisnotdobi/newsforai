@@ -774,6 +774,104 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/42"
+    },
+    {
+      "event_id": "openai-dots-expanded-access-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "label": "OpenAI — dots 제공 확대"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Dots availability",
+          "entry": "2026-12-02 Dots availability"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "google-gemini-4-live-translate-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "label": "Google — Gemini 4 Live·Live Translate"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "openai-mobile-redesign-2026-11-19",
+      "revision": "expanded-plans-2026-12-02",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Updated mobile experience",
+          "entry": "2026-12-02 Updated mobile experience"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "openai-1password-work-dots-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — 1Password",
+          "entry": "2026-12-02 1Password"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "openai-chatgpt-gift-cards-2026-12-01",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Gift cards",
+          "entry": "2026-12-01 Gift cards"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "openai-chatgpt-movie-search-2026-12-01",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Movies and showtimes",
+          "entry": "2026-12-01 Movies and showtimes"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+    },
+    {
+      "event_id": "openai-chatgpt-live-events-2026-11-30",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Live events",
+          "entry": "2026-11-30 Live events"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
     }
   ],
   "publications": [
@@ -2165,9 +2263,7 @@
       "confirmed_at": "2026-11-26T11:04:12.630565+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-03-weekly",
       "category": "종합",
@@ -2329,9 +2425,16 @@
         }
       ],
       "started_at": "2026-12-03T11:10:04.115994+09:00",
-      "body_sha256": "fc3ca27ba6e40309e407e531bd76cc1c7f5bf0678c3da4b7e007294a9ff8f124"
+      "body_sha256": "fc3ca27ba6e40309e407e531bd76cc1c7f5bf0678c3da4b7e007294a9ff8f124",
+      "article_id": "46",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46",
+      "posted_at": "2026-12-03T11:10:07.221540+09:00",
+      "confirmed_at": "2026-12-03T11:10:07.221556+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
