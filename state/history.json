@@ -2485,7 +2485,60 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-03-weekly",
+      "category": "음악",
+      "title": "🎵 음악 AI 뉴스레터 — Seed Audio 1.5, 대사·음악·효과음 함께 생성 외 1건",
+      "items": [
+        {
+          "event_id": "higgsfield-seed-audio-1-5-2026-11-30",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-11-30",
+          "headline": "Seed Audio 1.5, 대사·음악·효과음 함께 생성",
+          "bullets": [
+            "영상 입력에 맞춰 대사·음악·환경음·효과음을 생성합니다.",
+            "각 소리를 별도 트랙으로 내보내 편집할 수 있습니다.",
+            "음성·오디오 참조 최대 6개와 영상 1개를 지원합니다.",
+            "MP3·WAV·Opus 출력과 18개 언어 립싱크 더빙을 제공합니다."
+          ],
+          "conditions": "Higgsfield의 Audio에서 이용합니다. 출력은 1~4개 변형·8~48kHz이며 요금제·지역은 발표에 명시되지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Seed Audio 1.5",
+              "entry": "2026-11-30 Seed Audio 1.5"
+            }
+          ],
+          "evidence": "Nov30 changelog: video input, separated tracks attributed to ByteDance, limits,formats,dubbing18."
+        },
+        {
+          "event_id": "suno-holiday-remix-2026-12-02",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-02",
+          "headline": "Suno, 연말 명곡 40여 곡 리믹스 제공",
+          "bullets": [
+            "퍼블릭 도메인에 속하는 여러 언어의 시즌 음악 40곡 이상을 추가했습니다.",
+            "장르를 바꿔 커버하거나 가사를 수정·번역할 수 있습니다.",
+            "다른 곡과 섞거나 일부를 샘플링하고 구간을 편집할 수 있습니다."
+          ],
+          "conditions": "공식 목록에서 곡을 선택합니다. 이번 발표에는 요금제·지역별 조건이나 상업 이용 범위를 별도로 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+              "label": "Suno — Holiday Classics"
+            }
+          ],
+          "evidence": "Dec2 release of public-domain collection; not a blanket commercial-rights claim.",
+          "outlook": "아티스트가 참여에 동의하고 팬의 재창작에 따라 보상받는 환경을 파트너들과 만들겠다는 장기 방향을 제시했습니다."
+        }
+      ],
+      "started_at": "2026-12-03T11:10:45.920867+09:00",
+      "body_sha256": "07ce6b5d32aa713f043788509c66bba5b4f96d0cb74e2cb333f28a772af53e5f"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
