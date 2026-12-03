@@ -885,6 +885,33 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/47"
+    },
+    {
+      "event_id": "higgsfield-seed-audio-1-5-2026-11-30",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Seed Audio 1.5",
+          "entry": "2026-11-30 Seed Audio 1.5"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/48"
+    },
+    {
+      "event_id": "suno-holiday-remix-2026-12-02",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+          "label": "Suno — Holiday Classics"
+        }
+      ],
+      "article_source_aliases": [
+        "https://suno.com/blog/remix-the-holiday-classics-on-suno"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/48"
     }
   ],
   "publications": [
@@ -2483,9 +2510,7 @@
       "confirmed_at": "2026-12-03T11:10:27.844631+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-03-weekly",
       "category": "음악",
@@ -2536,9 +2561,16 @@
         }
       ],
       "started_at": "2026-12-03T11:10:45.920867+09:00",
-      "body_sha256": "07ce6b5d32aa713f043788509c66bba5b4f96d0cb74e2cb333f28a772af53e5f"
+      "body_sha256": "07ce6b5d32aa713f043788509c66bba5b4f96d0cb74e2cb333f28a772af53e5f",
+      "article_id": "48",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/48",
+      "posted_at": "2026-12-03T11:10:48.366976+09:00",
+      "confirmed_at": "2026-12-03T11:10:48.366990+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
