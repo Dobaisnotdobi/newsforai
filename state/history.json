@@ -2167,7 +2167,171 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-03-weekly",
+      "category": "종합",
+      "title": "🤖 종합 AI 뉴스레터 — ChatGPT dots, Plus 확대와 활동 보기 추가 외 6건",
+      "items": [
+        {
+          "event_id": "openai-dots-expanded-access-2026-12-02",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-02",
+          "headline": "ChatGPT dots, Plus 확대와 활동 보기 추가",
+          "bullets": [
+            "대화 사이에도 맡긴 일을 이어가는 개인 에이전트의 제공 범위를 넓혔습니다.",
+            "활동 보기에서 진행 중인 일·완료 결과·지속 확인 작업을 볼 수 있습니다.",
+            "Plus·Pro·Business에는 일시적으로 확대된 사용량을 제공합니다."
+          ],
+          "conditions": "지원 지역의 18세 이상 Plus 및 EEA·영국·스위스의 18세 이상 Pro로 확대합니다. Enterprise는 2027년 1월 13일까지 추가 요금 없이 체험하고 1월 14일부터 과금합니다. dot이 시작한 Work·Codex 작업은 기존 사용량·요금 규칙을 따릅니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+              "label": "OpenAI — dots 제공 확대"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Dots availability",
+              "entry": "2026-12-02 Dots availability"
+            }
+          ],
+          "evidence": "Dec 2 official product article and release note consolidated. Supported-region/18+ qualification from help; Activity, temporary usage extension and Enterprise Jan13/14 billing from original. Wallet and mobile details not duplicated here."
+        },
+        {
+          "event_id": "google-gemini-4-live-translate-2026-12-02",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-02",
+          "headline": "Gemini 4 Live·Live Translate, 실시간 음성·번역 강화",
+          "bullets": [
+            "Google은 Live의 첫 음성 응답 지연을 이전 세대 대비 3분의 1 이하로 줄였다고 발표했습니다.",
+            "Live Translate는 70개 이상 언어와 자동 에코 감소를 지원합니다.",
+            "개발자용 음성 2,000개 이상과 Live의 화면·카메라 변화 감지 기능을 추가했습니다.",
+            "Gemini 앱에는 한국 등 지역 억양을 반영한 음성을 추가했습니다."
+          ],
+          "conditions": "두 모델은 AI Studio·Live API에 순차 제공됩니다. Live는 Gemini 앱·Antigravity에서 이용 가능하며, Translate는 번역·Meet에 배포 중입니다. 음성 복제는 Gemini API Tier 3와 음성 동의 확인이 필요하고, 능동 영상 감지는 Live API에서 미리보기입니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "label": "Google — Gemini 4 Live·Live Translate"
+            }
+          ],
+          "evidence": "Dec2 original body (not generated summary): 3x initial audio,70+ languages,2000 voices, Tier3 consent, proactive video preview, rollout surfaces.",
+          "outlook": "Search Live 확대는 앞으로 수주에 걸쳐 진행하며, Gemini 탑재 안경은 12월 10일 출시 예정이라고 밝혔습니다."
+        },
+        {
+          "event_id": "openai-mobile-redesign-2026-11-19",
+          "revision": "expanded-plans-2026-12-02",
+          "category": "종합",
+          "announced_on": "2026-12-02",
+          "headline": "ChatGPT 모바일 개편, Plus·Business로 확대",
+          "bullets": [
+            "Plus·Pro·Business로 순차 배포합니다.",
+            "자주 쓰는 기능을 탭 바에 고정합니다.",
+            "More 탭에서 다른 기능을 찾습니다."
+          ],
+          "conditions": "iPhone Duo도 포함합니다. 이번 기록에는 국가별 제외 목록이 없습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Updated mobile experience",
+              "entry": "2026-12-02 Updated mobile experience"
+            }
+          ],
+          "evidence": "Dec2 help expands plan coverage; no assertion that prior Korea exclusion is lifted.",
+          "change": "11월의 Pro·일부 Plus 중심 배포에서 대상 요금제를 확대했습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/39"
+        },
+        {
+          "event_id": "openai-1password-work-dots-2026-12-02",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-02",
+          "headline": "ChatGPT Work·dots, 1Password 로그인 연동",
+          "bullets": [
+            "저장된 로그인을 선택해 승인합니다.",
+            "비밀번호는 모델에 표시되지 않습니다.",
+            "설정에서 연결을 해제할 수 있습니다."
+          ],
+          "conditions": "Work는 Plus·Pro·Business 대상입니다. 1password.com의 개인 계정을 연결하며, dot에서도 로그인 요청 시 이용합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — 1Password",
+              "entry": "2026-12-02 1Password"
+            }
+          ],
+          "evidence": "Dec2 help specifies personal 1password.com accounts and Work tiers."
+        },
+        {
+          "event_id": "openai-chatgpt-gift-cards-2026-12-01",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-01",
+          "headline": "ChatGPT, 디지털 기프트카드 직접 구매",
+          "bullets": [
+            "금액·디자인을 골라 전송합니다.",
+            "수신자는 교환 페이지에서 등록합니다.",
+            "잔액은 적격 구독·크레딧 구매에 씁니다."
+          ],
+          "conditions": "미국 웹·데스크톱에 순차 제공하며 사용은 ChatGPT 웹 기준입니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Gift cards",
+              "entry": "2026-12-01 Gift cards"
+            }
+          ],
+          "evidence": "Dec1 help: US web/desktop rollout, eligible purchases on web."
+        },
+        {
+          "event_id": "openai-chatgpt-movie-search-2026-12-01",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-01",
+          "headline": "ChatGPT, 주변 영화·상영 시간 검색",
+          "bullets": [
+            "주변 상영작을 찾습니다.",
+            "극장·상영 시간을 비교합니다.",
+            "구매 링크를 열어 Fandango로 이동합니다."
+          ],
+          "conditions": "미국 Free·Go·Plus·비로그인에 순차 제공됩니다. ChatGPT가 티켓을 구매하거나 좌석을 예약하지는 않습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Movies and showtimes",
+              "entry": "2026-12-01 Movies and showtimes"
+            }
+          ],
+          "evidence": "Dec1 help specifies tiers and no purchase/reservation."
+        },
+        {
+          "event_id": "openai-chatgpt-live-events-2026-11-30",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-11-30",
+          "headline": "ChatGPT, 공연·스포츠 행사 검색",
+          "bullets": [
+            "도시·장소별 행사를 찾습니다.",
+            "콘서트·스포츠·코미디·연극을 지원합니다.",
+            "판매처 링크에서 구매를 진행합니다."
+          ],
+          "conditions": "미국 무료·유료 이용자에게 순차 제공하되 Teams·Business·Enterprise는 제외합니다. 검색만으로 예약되지 않습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Live events",
+              "entry": "2026-11-30 Live events"
+            }
+          ],
+          "evidence": "Nov30 help: US excluding Teams Business Enterprise; external purchase."
+        }
+      ],
+      "started_at": "2026-12-03T11:10:04.115994+09:00",
+      "body_sha256": "fc3ca27ba6e40309e407e531bd76cc1c7f5bf0678c3da4b7e007294a9ff8f124"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
