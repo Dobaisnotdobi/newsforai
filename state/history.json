@@ -2570,7 +2570,122 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-03-weekly",
+      "category": "기타",
+      "title": "🛠️ 기타 AI 뉴스레터 — ChatGPT Salesforce 연동, 마케팅·견적 업무 확대 외 4건",
+      "items": [
+        {
+          "event_id": "openai-salesforce-workflows-2026-12-02",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-02",
+          "headline": "ChatGPT Salesforce 연동, 마케팅·견적 업무 확대",
+          "bullets": [
+            "Sales Cloud에서 영업 위험·회의 준비·후속 연락·기회 정보 변경안을 다룹니다.",
+            "Marketing Cloud로 캠페인 초안·성과 분석을 지원합니다.",
+            "Revenue Cloud의 상품·가격 정보로 견적을 만들고 Salesforce 승인 절차로 보냅니다.",
+            "음성 대화와 dots를 통해 지속 업무를 맡길 수 있습니다."
+          ],
+          "conditions": "강화된 플러그인은 베타입니다. 요금제·워크스페이스 설정에 따라 접근이 달라지며 관리자가 쓰기 도구를 통제합니다. Salesforce 계정 권한·업무 규칙·필수 승인이 유지되고 기록 변경안은 사용자가 확인합니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+              "label": "OpenAI — Salesforce 워크플로 확대"
+            }
+          ],
+          "evidence": "Dec2 original and help same announcement merged; beta, three clouds, workspace and record approval controls."
+        },
+        {
+          "event_id": "openai-gpt-6-cyber",
+          "revision": "aws-daybreak-2026-12-01",
+          "category": "기타",
+          "announced_on": "2026-12-01",
+          "headline": "OpenAI·AWS, Bedrock의 보안 모델·크레딧 확대",
+          "bullets": [
+            "적격 AWS 고객은 Daybreak Red의 GPT-6 Cyber와 Blue의 GPT-6 Sol·Luna로 방어를 점검할 수 있습니다.",
+            "필수 서비스 산업의 적격 고객에게 고객당 5만 달러, 총 최대 2,500만 달러 규모의 AWS 크레딧을 제공합니다.",
+            "고객 AWS 환경에서 함께 일하는 양사 엔지니어링 지원 프로그램도 발표했습니다."
+          ],
+          "conditions": "크레딧은 적격 Daybreak 모델에 적용되며 2027년 3월 31일 만료됩니다. 대상 조건을 충족해야 합니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+              "label": "OpenAI — AWS re:Invent 협력 확대"
+            }
+          ],
+          "evidence": "Dec1 official: current GPT6 Cyber via Bedrock, credits exact eligibility/expiry. GPT6.2 Cyber future only.",
+          "change": "기존 GPT-6 Cyber 발표에 이어 AWS Bedrock 접근과 도입 지원 조건이 추가됐습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/15",
+          "outlook": "GPT-6.2 Cyber의 Bedrock 제공과 AWS Continuum·Daybreak 연동은 향후 계획으로 발표했습니다."
+        },
+        {
+          "event_id": "google-cellgemma-2026-12-01",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-01",
+          "headline": "Google CellGemma, 세포 반응 예측 모델 공개",
+          "bullets": [
+            "약물·면역 신호·유전자 변화 등에 대한 세포 반응을 예측합니다.",
+            "Gemma 4 E4B 기반으로 워크스테이션 GPU 한 대에서 실행하도록 설계했습니다.",
+            "암세포의 CAR T 반응을 높일 후보를 찾고 실험실에서 검증한 사례를 제시했습니다."
+          ],
+          "conditions": "Apache 2.0으로 공개하며 Hugging Face·Colab·AI Studio에서 제공합니다. 발표의 암세포 결과는 실험실 개념 검증이며 사람 대상 치료 효과를 입증한 결과가 아닙니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+              "label": "Google — CellGemma"
+            }
+          ],
+          "evidence": "Dec1 original: open Apache2, E4B singleGPU, in-vitro proof of concept not clinical outcome."
+        },
+        {
+          "event_id": "google-antigravity-scientific-literature-2026-12-01",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-01",
+          "headline": "Antigravity, 논문 데이터 추출·인용 검증 도구",
+          "bullets": [
+            "Dataset Curator가 PDF·그림·보충 자료의 데이터를 출처와 연결해 모읍니다.",
+            "Citation Checker가 참고문헌의 존재와 인용 주장의 근거를 확인합니다.",
+            "Paper Finder는 공개 논문·그림·보충 자료 검색을 지원합니다."
+          ],
+          "conditions": "Antigravity의 Scientific Literature 플러그인에서 제공합니다. 확인 불충분한 주장은 연구자의 검토가 필요하며, 유료·로그인 장벽을 우회하지 않습니다. 별도 지역·요금 조건은 발표에 없습니다.",
+          "sources": [
+            {
+              "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+              "label": "Google DeepMind — Scientific Literature"
+            }
+          ],
+          "evidence": "Dec1 original launches two customizations; open-access retrieval and human judgement limitations explicit."
+        },
+        {
+          "event_id": "meta-dating-assistant-memory-2026-12-02",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-02",
+          "headline": "Meta AI 데이팅 도우미, 취향 퀴즈·장기 기억 추가",
+          "bullets": [
+            "생활 방식·관계 목표 퀴즈로 선호를 파악합니다.",
+            "대화에서 공유한 취향·맥락을 기억하며 설정에서 확인·수정할 수 있습니다.",
+            "Instagram 사진과 활동을 활용해 프로필·관심사를 구성하도록 지원합니다."
+          ],
+          "conditions": "Facebook Dating은 Facebook 앱 안의 무료 서비스로 미국 등 50개 이상 국가에서 제공합니다. AI 도우미의 미국·캐나다 이용을 언급하지만 이번 새 기능의 국가별 배포 목록은 제시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+              "label": "Meta — Dating 도우미 개선"
+            }
+          ],
+          "evidence": "Dec2 original body distinguishes now-memory/quizzes vs soon-voice; general Dating regions not conflated with AI rollout.",
+          "outlook": "AI 도우미와 음성으로 대화하는 기능은 곧 제공할 예정이라고 밝혔습니다."
+        }
+      ],
+      "started_at": "2026-12-03T11:11:06.623809+09:00",
+      "body_sha256": "6c4ab5031ca5fd3c7e3123c1c2e93d5c498821b2582bcae0c80cd55b235bc4b5"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
