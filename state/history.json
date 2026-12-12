@@ -3174,7 +3174,90 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-12-weekly",
+      "category": "이미지",
+      "title": "🎨 이미지 AI 뉴스레터 — Nano Banana 3, 부분 편집·레이어·투명 배경 강화 외 2건",
+      "items": [
+        {
+          "event_id": "google-nano-banana-3-2026-12-08",
+          "revision": "launch",
+          "category": "이미지",
+          "announced_on": "2026-12-08",
+          "headline": "Nano Banana 3, 부분 편집·레이어·투명 배경 강화",
+          "bullets": [
+            "선택한 물체만 분리·편집하고 다른 부분을 유지합니다.",
+            "편집 가능한 레이어와 투명 배경을 지원합니다.",
+            "인물·제품의 일관성과 반복 편집을 개선했습니다.",
+            "기본 1K·2K 출력과 최대 8K 업스케일을 지원합니다."
+          ],
+          "conditions": "Gemini 앱·AI Studio/API·Gemini for business·Flow 등에 제공하며 기능은 제품별로 다릅니다. Runway는 유료 요금제, Higgsfield는 웹·MCP에서 제공합니다. 공식 글은 12월 8일 발표, 9일 수정 기준입니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "label": "Google — Nano Banana 3"
+            },
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — Nano Banana 3",
+              "entry": "2026-12-08 Nano Banana 3"
+            },
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Nano Banana 3",
+              "entry": "2026-12-08 Nano Banana 3"
+            }
+          ],
+          "evidence": "Original date Dec8 updatedDec9; native1K2K vs upscale4K8K distinction. Platform aliases merged."
+        },
+        {
+          "event_id": "higgsfield-flux-3-1-image-2026-12-03",
+          "revision": "launch",
+          "category": "이미지",
+          "announced_on": "2026-12-03",
+          "headline": "Higgsfield, FLUX 3.1 Image 도입",
+          "bullets": [
+            "부분 수정·물체 이동을 지원합니다.",
+            "여러 참조 이미지로 일관성을 유지합니다.",
+            "Fast·Quality 모드를 선택합니다."
+          ],
+          "conditions": "1K·2K·4K, JPEG·PNG 출력입니다. 영역 도구는 생성당 하나를 사용하며 요금·지역은 명시되지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — FLUX 3.1 Image",
+              "entry": "2026-12-03 FLUX 3.1 Image"
+            }
+          ],
+          "evidence": "Date-only boundary included; not in history. Region edits one tool pergeneration."
+        },
+        {
+          "event_id": "openai-images-merchandise-2026-12-10",
+          "revision": "launch",
+          "category": "이미지",
+          "announced_on": "2026-12-10",
+          "headline": "ChatGPT 이미지로 맞춤 상품 주문",
+          "bullets": [
+            "Instant에서 디자인을 만듭니다.",
+            "상품에 적용해 미리 봅니다.",
+            "Fourthwall에서 결제·제작·배송합니다."
+          ],
+          "conditions": "미국에 순차 제공합니다. 해당 대화의 새 이미지가 대상이며 기존 이미지는 다시 생성해야 합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Images merchandise",
+              "entry": "2026-12-10 Images merchandise"
+            }
+          ],
+          "evidence": "Dec10 help: US,new images,Fourthwall checkout."
+        }
+      ],
+      "started_at": "2026-12-12T21:14:38.459834+09:00",
+      "body_sha256": "af63b36cd2ccac72e1ce38f14e48e18a5e89c798bdc187bae098ed9a1ac285ba"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
