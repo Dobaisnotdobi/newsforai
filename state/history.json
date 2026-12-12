@@ -3312,7 +3312,38 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-12-weekly",
+      "category": "음악",
+      "title": "🎵 음악 AI 뉴스레터 — Suno, 창작 과정 공유·인간 창작 배지 도입 예고",
+      "items": [
+        {
+          "event_id": "suno-liner-notes-plan-2026-12-07",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-07",
+          "headline": "Suno, 창작 과정 공유·인간 창작 배지 도입 예고",
+          "bullets": [
+            "수익화 판단에서 사용 도구보다 인간의 노력·의도를 중시한다는 원칙을 공개했습니다.",
+            "단순 지시로 만든 음악의 투명성과 창작자의 선택권을 함께 강조했습니다.",
+            "제작 전 과정을 고려하는 방식으로 업계와 협력하겠다고 밝혔습니다."
+          ],
+          "conditions": "12월 7일 발표는 원칙과 향후 계획입니다. 현재 모든 곡에 새 배지가 적용되거나 수익화 조건이 일괄 변경됐다는 발표는 아닙니다.",
+          "sources": [
+            {
+              "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+              "label": "Suno — 인간 창작과 수익화 원칙"
+            }
+          ],
+          "evidence": "Dec7 original future weeks, optional private read-only Liner Notes and verified minimum human creativity badge.",
+          "outlook": "앞으로 수주 내 선택적으로 공유하는 비공개 읽기 전용 Liner Notes와, 일정 수준의 인간 창작 기여가 확인된 곡에 붙이는 선택형 배지를 도입할 계획입니다."
+        }
+      ],
+      "started_at": "2026-12-12T21:14:58.939674+09:00",
+      "body_sha256": "567fd90ed947566a1ccaacc4210c884ead8bb7987451ed3c7da7411503ba06f3"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
