@@ -1201,6 +1201,132 @@
         "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/53"
+    },
+    {
+      "event_id": "google-gemini-transcribe-1-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "label": "Google — Gemini Transcribe 1"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "google-alphafold-kinome-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "label": "Google DeepMind — AlphaFold Kinome"
+        }
+      ],
+      "article_source_aliases": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "cursor-multiplayer-agents-2026-12-07",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://cursor.com/changelog",
+          "label": "Cursor — Multiplayer Agents",
+          "entry": "2026-12-07 Multiplayer Agents"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "meta-muse-charm-2026-12-03",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "label": "Meta — Muse Charm"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "meta-muse-small-business-au-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+          "label": "Meta — 호주 소기업용 Muse"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "openai-health-platform-expansion-2026-11-19",
+      "revision": "labs-2026-12-09",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Lab results and appointments",
+          "entry": "2026-12-09 Lab results and appointments"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "openai-real-estate-agent-2026-12-08",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Real Estate Agent",
+          "entry": "2026-12-08 Real Estate Agent"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "openai-tax-checkup-2026-12-03",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Tax Checkup",
+          "entry": "2026-12-03 Tax Checkup"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "runway-meta-campaign-creation-2026-12-04",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Meta Campaign Creation",
+          "entry": "2026-12-04 Meta Campaign Creation"
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Meta Campaign Creation in Ads Agent",
+          "entry": "2026-12-07 Meta Campaign Creation in Ads Agent"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
     }
   ],
   "publications": [
@@ -3360,9 +3486,7 @@
       "confirmed_at": "2026-12-12T21:15:01.409796+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-12-weekly",
       "category": "기타",
@@ -3563,9 +3687,16 @@
         }
       ],
       "started_at": "2026-12-12T21:15:19.565177+09:00",
-      "body_sha256": "1371cee57c1b084f26a65e4e4d19db4d3125525b2c62b814387b1e088bfd4b25"
+      "body_sha256": "1371cee57c1b084f26a65e4e4d19db4d3125525b2c62b814387b1e088bfd4b25",
+      "article_id": "54",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54",
+      "posted_at": "2026-12-12T21:15:22.109382+09:00",
+      "confirmed_at": "2026-12-12T21:15:22.109400+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
