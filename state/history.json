@@ -3047,7 +3047,85 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-12-weekly",
+      "category": "영상",
+      "title": "🎬 영상 AI 뉴스레터 — Higgsfield, FLUX 3.1 Video 도입 외 2건",
+      "items": [
+        {
+          "event_id": "higgsfield-flux-3-1-video-2026-12-09",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-09",
+          "headline": "Higgsfield, FLUX 3.1 Video 도입",
+          "bullets": [
+            "텍스트·참조로 소리 포함 영상을 생성합니다.",
+            "완성 영상을 지시문으로 편집합니다.",
+            "최대 8개 혼합 참조를 지원합니다."
+          ],
+          "conditions": "웹·MCP에서 5~20초·720p~4K를 지원합니다. 참조 생성은 텍스트 전용보다 비싸며 Fast·Quality를 선택합니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — FLUX 3.1 Video",
+              "entry": "2026-12-09 FLUX 3.1 Video"
+            }
+          ],
+          "evidence": "Dec9 official integration; edit limit sourcevideo+7 refs, generalref8; duration,resolution,cost stated."
+        },
+        {
+          "event_id": "happywan-platform-launch-2026-12-07",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-07",
+          "headline": "Happy Wan·Prime, Higgsfield·Runway에 도입",
+          "bullets": [
+            "영상·대사·음악을 함께 생성합니다.",
+            "Higgsfield는 참조·프레임·편집·연장을 지원합니다.",
+            "1080p로 2~45초를 출력합니다."
+          ],
+          "conditions": "Higgsfield Prime은 더 빠르고 비용이 높습니다. Runway는 모든 요금제 대상입니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Happy Wan",
+              "entry": "2026-12-07 Happy Wan"
+            },
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — HappyWan",
+              "entry": "2026-12-07 HappyWan"
+            }
+          ],
+          "evidence": "Dec7 two integrations merged; Higgsfield output and Prime cost,Runway allplans."
+        },
+        {
+          "event_id": "higgsfield-musical-cards-2026-12-10",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-10",
+          "headline": "Musical Cards, 맞춤 노래가 담긴 영상 카드",
+          "bullets": [
+            "이름·사진·인물 정보로 노래를 만듭니다.",
+            "장르·행사 주제를 선택합니다.",
+            "20~120초 세로 만화 영상과 가사 자막을 만듭니다."
+          ],
+          "conditions": "웹·MCP에서 제공합니다. 예상 크레딧을 선점한 뒤 최종 사용량을 정산하고 잔액을 돌려줍니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Musical Cards",
+              "entry": "2026-12-10 Musical Cards"
+            }
+          ],
+          "evidence": "Dec10 original 9:16,20-120s,optional lyrics,reserved credits/refund."
+        }
+      ],
+      "started_at": "2026-12-12T21:14:17.978920+09:00",
+      "body_sha256": "d6c357bdc3895e46b78bd1a873a2ba22c6a46d3a45f3aaee98de7c281d87e541"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
