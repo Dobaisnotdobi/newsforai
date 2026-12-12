@@ -1137,6 +1137,56 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/51"
+    },
+    {
+      "event_id": "google-nano-banana-3-2026-12-08",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "label": "Google — Nano Banana 3"
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Nano Banana 3",
+          "entry": "2026-12-08 Nano Banana 3"
+        },
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Nano Banana 3",
+          "entry": "2026-12-08 Nano Banana 3"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/52"
+    },
+    {
+      "event_id": "higgsfield-flux-3-1-image-2026-12-03",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — FLUX 3.1 Image",
+          "entry": "2026-12-03 FLUX 3.1 Image"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/52"
+    },
+    {
+      "event_id": "openai-images-merchandise-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Images merchandise",
+          "entry": "2026-12-10 Images merchandise"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/52"
     }
   ],
   "publications": [
@@ -3172,9 +3222,7 @@
       "confirmed_at": "2026-12-12T21:14:20.290564+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-12-weekly",
       "category": "이미지",
@@ -3255,9 +3303,16 @@
         }
       ],
       "started_at": "2026-12-12T21:14:38.459834+09:00",
-      "body_sha256": "af63b36cd2ccac72e1ce38f14e48e18a5e89c798bdc187bae098ed9a1ac285ba"
+      "body_sha256": "af63b36cd2ccac72e1ce38f14e48e18a5e89c798bdc187bae098ed9a1ac285ba",
+      "article_id": "52",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/52",
+      "posted_at": "2026-12-12T21:14:40.719333+09:00",
+      "confirmed_at": "2026-12-12T21:14:40.719352+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
