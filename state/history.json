@@ -2760,7 +2760,178 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-12-weekly",
+      "category": "종합",
+      "title": "🤖 종합 AI 뉴스레터 — GPT-6.3 Astra, 영상·음성 이해와 장시간 작업 강화 외 6건",
+      "items": [
+        {
+          "event_id": "openai-gpt-6-3-astra",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-11",
+          "headline": "GPT-6.3 Astra, 영상·음성 이해와 장시간 작업 강화",
+          "bullets": [
+            "코딩·시각 디자인·전문 업무 성능을 개선했다고 발표했습니다.",
+            "업로드한 영상의 움직임과 소리를 직접 이해하는 기능을 도입했습니다.",
+            "Codex·Responses API에 단일 요청을 오래 수행하는 persistent mode를 추가했습니다.",
+            "Plus·Pro·Business의 Astra 사용량을 6.2 대비 3배로 확대합니다."
+          ],
+          "conditions": "ChatGPT·Codex의 Plus·Pro·Business·Edu·Enterprise에 순차 제공합니다. API는 gpt-6.3-astra이며 100만 토큰당 입력 $8·캐시 입력 $0.40·출력 $40으로 이전과 같습니다. 영상·음성 기능은 계정·클라이언트·워크스페이스에 따라 다릅니다. Higgsfield Supercomputer에도 도입됐습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "label": "OpenAI — GPT-6.3 Astra"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — GPT-6.3 Astra",
+              "entry": "2026-12-11 GPT-6.3 Astra"
+            },
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — GPT-6.3 Astra",
+              "entry": "2026-12-11 GPT-6.3 Astra"
+            }
+          ],
+          "evidence": "Official RSS Dec11 and original pricing/availability/persistent mode reviewed; release notes qualify media access. Higgsfield same launch consolidated."
+        },
+        {
+          "event_id": "meta-muse-eu-2026-12-07",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-07",
+          "headline": "Meta Muse, EU에 개인 AI 에이전트 출시",
+          "bullets": [
+            "연결 앱·웹사이트에서 작업을 계획하고 수행합니다.",
+            "이메일 전송·구매 등 중요한 행동 전에 승인을 받습니다.",
+            "이름·외형·성격을 설정하고 앱·WhatsApp에서 같은 Muse와 대화합니다."
+          ],
+          "conditions": "EU의 18세 이상에게 iOS·Android·웹으로 제공합니다. 기본 이용은 무료이며 사용량 확대용 구독이 있습니다. AI 개선용 상호작용 사용 여부를 설정에서 바꿀 수 있습니다.",
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+              "label": "Meta — Muse EU 출시"
+            }
+          ],
+          "evidence": "Dec7 original: EU18+, platforms,optional subscription, training toggle.",
+          "outlook": "Meta AI 안경 지원은 향후 수개월 내 계획입니다."
+        },
+        {
+          "event_id": "openai-dots-expanded-access-2026-12-02",
+          "revision": "email-2026-12-08",
+          "category": "종합",
+          "announced_on": "2026-12-08",
+          "headline": "ChatGPT dot, 전용 이메일로 업무 받기",
+          "bullets": [
+            "메일·첨부파일을 전달해 일을 맡깁니다.",
+            "참조 수신자로 넣을 수 있습니다.",
+            "받은편지함 연결 없이 회신·업데이트를 받습니다."
+          ],
+          "conditions": "전 세계 Pro·Business에 순차 제공됩니다. Enterprise 미리보기는 관리자 활성화가 필요하며 본인의 이메일·지시만 처리합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Email your dot",
+              "entry": "2026-12-08 Email your dot"
+            }
+          ],
+          "evidence": "Dec8 help: shipped email feature,only owner,Enterprise default off.",
+          "change": "제공 범위 확대 이후 전용 이메일 기능이 추가됐습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/46"
+        },
+        {
+          "event_id": "openai-voice-retirement-2026-12-11",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-11",
+          "headline": "ChatGPT 음성, GPT-Live 기본 전환",
+          "bullets": [
+            "기존 Advanced·Standard Voice 종료를 공지했습니다.",
+            "일반 음성 대화는 GPT-Live가 기본입니다.",
+            "적격 구독자의 모바일 실시간 영상·화면 공유는 유지합니다."
+          ],
+          "conditions": "iOS·Android 구버전은 업데이트 안내가 표시될 수 있습니다. 영상·화면 공유는 별도 기존 기능을 사용합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Voice retirement",
+              "entry": "2026-12-11 Voice retirement"
+            }
+          ],
+          "evidence": "Dec11 help distinguishes retired general voice from continued Advanced Voice live-sharing features."
+        },
+        {
+          "event_id": "openai-composer-predictions-2026-12-04",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-04",
+          "headline": "ChatGPT Pro, 다음 메시지 제안 정식 제공",
+          "bullets": [
+            "대화에 맞는 다음 메시지를 제안합니다.",
+            "보내기 전에 수정할 수 있습니다.",
+            "제안 생성은 추가 과금·사용량 차감이 없습니다."
+          ],
+          "conditions": "지원 지역의 18세 이상 개인 Pro 대상이며 Codex cloud·Work로 순차 확대합니다. 전송에는 일반 요금·한도가 적용됩니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Composer predictions",
+              "entry": "2026-12-04 Composer predictions"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/20001601-composer-predictions",
+              "label": "OpenAI — 메시지 제안 이용 안내"
+            }
+          ],
+          "evidence": "Dec4 help beta exit,personalPro18+,supportedregions and billing distinction. Current official feature guide confirms personalPro Work/cloud rollout, editing and no extra charge; other eligible tiers exist for local/SSH."
+        },
+        {
+          "event_id": "openai-violence-interventions-2026-12-09",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-09",
+          "headline": "ChatGPT, 폭력 위험 대화의 경고·접근 제한 도입",
+          "bullets": [
+            "위험한 폭력 집착 양상에 자동 경고를 표시합니다.",
+            "타인의 안전이 우려되는 대화를 종료하고 해당 대화 접근을 막을 수 있습니다.",
+            "우려되는 사용이 여러 대화에서 이어지면 계정을 24시간 일시 중지할 수 있습니다."
+          ],
+          "conditions": "단순히 폭력을 논의했다는 이유로 적용하는 조치는 아닙니다. 순차 도입 중이며 심각한 위반에는 별도 영구 비활성화가 가능합니다. 연결된 청소년 계정의 보호자에게 안전 알림을 보낼 수 있습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+              "label": "OpenAI — 폭력 위험 개입 안내"
+            }
+          ],
+          "evidence": "Dec9 original: persistent concerning behavior,closed chats unavailable,24h pause,gradual rollout."
+        },
+        {
+          "event_id": "openai-au-privacy-disclosure-2026-12-10",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-10",
+          "headline": "OpenAI, 호주 이용자 개인정보 처리 안내 공개",
+          "bullets": [
+            "자동화 프로그램이 계정 제재·위험 검토·연령 보호 판단을 지원할 수 있다고 설명했습니다.",
+            "모델 접근·사용량 한도·환불 판단과 맞춤 응답·광고 활용을 안내했습니다.",
+            "계정·접속·결제 정보뿐 아니라 프롬프트·업로드·기억 등도 처리 정보에 포함합니다."
+          ],
+          "conditions": "호주 이용자 대상 추가 안내이며 효력일은 12월 10일입니다. 이번 공지를 모든 국가의 새 정책 시행으로 해석하지 않습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/policies/au-privacy-information/",
+              "label": "OpenAI — 호주 이용자 추가 안내"
+            }
+          ],
+          "evidence": "Official RSS Dec10 matches effective date. Disclosure describes possible use; no unsupported assertion of newly introduced processing."
+        }
+      ],
+      "started_at": "2026-12-12T21:13:56.854998+09:00",
+      "body_sha256": "a7bd49d002b244908f490f4ac2f3e0214f9e8da4d0cc5b1292a0fa54a78c09e2"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
