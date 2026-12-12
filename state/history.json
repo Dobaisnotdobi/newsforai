@@ -982,6 +982,117 @@
         "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/49"
+    },
+    {
+      "event_id": "openai-gpt-6-3-astra",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "label": "OpenAI — GPT-6.3 Astra"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — GPT-6.3 Astra",
+          "entry": "2026-12-11 GPT-6.3 Astra"
+        },
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — GPT-6.3 Astra",
+          "entry": "2026-12-11 GPT-6.3 Astra"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "meta-muse-eu-2026-12-07",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "label": "Meta — Muse EU 출시"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "openai-dots-expanded-access-2026-12-02",
+      "revision": "email-2026-12-08",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Email your dot",
+          "entry": "2026-12-08 Email your dot"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "openai-voice-retirement-2026-12-11",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Voice retirement",
+          "entry": "2026-12-11 Voice retirement"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "openai-composer-predictions-2026-12-04",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Composer predictions",
+          "entry": "2026-12-04 Composer predictions"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001601-composer-predictions",
+          "label": "OpenAI — 메시지 제안 이용 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://help.openai.com/en/articles/20001601-composer-predictions"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "openai-violence-interventions-2026-12-09",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "label": "OpenAI — 폭력 위험 개입 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/violence-interventions-in-chatgpt"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "openai-au-privacy-disclosure-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/policies/au-privacy-information/",
+          "label": "OpenAI — 호주 이용자 추가 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/policies/au-privacy-information"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
     }
   ],
   "publications": [
@@ -2758,9 +2869,7 @@
       "confirmed_at": "2026-12-03T11:11:09.715224+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-12-weekly",
       "category": "종합",
@@ -2929,9 +3038,16 @@
         }
       ],
       "started_at": "2026-12-12T21:13:56.854998+09:00",
-      "body_sha256": "a7bd49d002b244908f490f4ac2f3e0214f9e8da4d0cc5b1292a0fa54a78c09e2"
+      "body_sha256": "a7bd49d002b244908f490f4ac2f3e0214f9e8da4d0cc5b1292a0fa54a78c09e2",
+      "article_id": "50",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50",
+      "posted_at": "2026-12-12T21:13:59.751770+09:00",
+      "confirmed_at": "2026-12-12T21:13:59.751789+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
