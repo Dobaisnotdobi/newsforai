@@ -1187,6 +1187,20 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/52"
+    },
+    {
+      "event_id": "suno-liner-notes-plan-2026-12-07",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+          "label": "Suno — 인간 창작과 수익화 원칙"
+        }
+      ],
+      "article_source_aliases": [
+        "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/53"
     }
   ],
   "publications": [
@@ -3310,9 +3324,7 @@
       "confirmed_at": "2026-12-12T21:14:40.719352+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-12-weekly",
       "category": "음악",
@@ -3341,9 +3353,16 @@
         }
       ],
       "started_at": "2026-12-12T21:14:58.939674+09:00",
-      "body_sha256": "567fd90ed947566a1ccaacc4210c884ead8bb7987451ed3c7da7411503ba06f3"
+      "body_sha256": "567fd90ed947566a1ccaacc4210c884ead8bb7987451ed3c7da7411503ba06f3",
+      "article_id": "53",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/53",
+      "posted_at": "2026-12-12T21:15:01.409776+09:00",
+      "confirmed_at": "2026-12-12T21:15:01.409796+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
