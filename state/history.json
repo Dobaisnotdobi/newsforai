@@ -1093,6 +1093,50 @@
         "https://openai.com/policies/au-privacy-information"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+    },
+    {
+      "event_id": "higgsfield-flux-3-1-video-2026-12-09",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — FLUX 3.1 Video",
+          "entry": "2026-12-09 FLUX 3.1 Video"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/51"
+    },
+    {
+      "event_id": "happywan-platform-launch-2026-12-07",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Happy Wan",
+          "entry": "2026-12-07 Happy Wan"
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — HappyWan",
+          "entry": "2026-12-07 HappyWan"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/51"
+    },
+    {
+      "event_id": "higgsfield-musical-cards-2026-12-10",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Musical Cards",
+          "entry": "2026-12-10 Musical Cards"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/51"
     }
   ],
   "publications": [
@@ -3045,9 +3089,7 @@
       "confirmed_at": "2026-12-12T21:13:59.751789+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-12-weekly",
       "category": "영상",
@@ -3123,9 +3165,16 @@
         }
       ],
       "started_at": "2026-12-12T21:14:17.978920+09:00",
-      "body_sha256": "d6c357bdc3895e46b78bd1a873a2ba22c6a46d3a45f3aaee98de7c281d87e541"
+      "body_sha256": "d6c357bdc3895e46b78bd1a873a2ba22c6a46d3a45f3aaee98de7c281d87e541",
+      "article_id": "51",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/51",
+      "posted_at": "2026-12-12T21:14:20.290545+09:00",
+      "confirmed_at": "2026-12-12T21:14:20.290564+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
