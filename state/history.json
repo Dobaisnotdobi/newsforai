@@ -1531,6 +1531,61 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57"
+    },
+    {
+      "event_id": "google-gemini-titanium-2026-12-16",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "label": "Google — Gemini Titanium"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58"
+    },
+    {
+      "event_id": "google-gemini-decision-2-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "label": "Google — Gemini Decision 2"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58"
+    },
+    {
+      "event_id": "anthropic-mhs-arm-2026-12-16",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "label": "Anthropic — MHS·Arm"
+        }
+      ],
+      "article_source_aliases": [
+        "https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58"
+    },
+    {
+      "event_id": "runway-agent-3d-modeling-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Agent 3D Modeling",
+          "entry": "2026-12-15 3D Modeling in Runway Agent"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58"
     }
   ],
   "publications": [
@@ -4252,9 +4307,7 @@
       "confirmed_at": "2026-12-17T11:05:13.827285+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-17-weekly",
       "category": "기타",
@@ -4344,9 +4397,16 @@
         }
       ],
       "started_at": "2026-12-17T11:05:32.846011+09:00",
-      "body_sha256": "e3737fa86f555a10f64bb315677b30f8f5b1cc8ac45b12d9eea17656898838be"
+      "body_sha256": "e3737fa86f555a10f64bb315677b30f8f5b1cc8ac45b12d9eea17656898838be",
+      "article_id": "58",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58",
+      "posted_at": "2026-12-17T11:05:35.664733+09:00",
+      "confirmed_at": "2026-12-17T11:05:35.664750+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
