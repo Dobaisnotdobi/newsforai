@@ -1327,6 +1327,92 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/54"
+    },
+    {
+      "event_id": "google-gemini-live-duplex-1-2026-12-16",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "label": "Google — Gemini Live 1·Duplex 1"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "openai-skydive-2026-12-14",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "label": "OpenAI — Skydive"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/meet-skydive"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "openai-chat-work-unified-2026-12-14",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Chat·Work 통합",
+          "entry": "2026-12-14 Chat and Work are now in one place"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "openai-dots-expanded-access-2026-12-02",
+      "revision": "plus-outbound-2026-12-15",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — dot 이메일 확대",
+          "entry": "2026-12-15 Email your dot on ChatGPT Plus"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "openai-read-aloud-voices-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Read Aloud 음성",
+          "entry": "2026-12-15 Updated voices in Read Aloud"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "meta-muse-india-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "label": "Meta — Muse 인도 출시"
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+          "label": "Meta — 인도 연결 서비스"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+        "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
     }
   ],
   "publications": [
@@ -3694,9 +3780,7 @@
       "confirmed_at": "2026-12-12T21:15:22.109400+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-17-weekly",
       "category": "종합",
@@ -3835,9 +3919,16 @@
         }
       ],
       "started_at": "2026-12-17T11:04:27.621182+09:00",
-      "body_sha256": "1a3ae13eaddc2f7e336e2cd8bcf3e2bd3f5ab8158991bb5c4e569154e9e4a871"
+      "body_sha256": "1a3ae13eaddc2f7e336e2cd8bcf3e2bd3f5ab8158991bb5c4e569154e9e4a871",
+      "article_id": "55",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55",
+      "posted_at": "2026-12-17T11:04:30.505360+09:00",
+      "confirmed_at": "2026-12-17T11:04:30.505375+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
