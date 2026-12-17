@@ -3696,7 +3696,148 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-17-weekly",
+      "category": "종합",
+      "title": "🤖 종합 AI 뉴스레터 — Gemini Live 1·Duplex 1, 실시간 음성·영상 대화 모델 공개 외 5건",
+      "items": [
+        {
+          "event_id": "google-gemini-live-duplex-1-2026-12-16",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-16",
+          "headline": "Gemini Live 1·Duplex 1, 실시간 음성·영상 대화 모델 공개",
+          "bullets": [
+            "Live 1은 70개 이상 언어와 2,000개 이상 음성을 지원합니다.",
+            "Duplex 1은 보고·듣고·말하는 동작을 동시에 처리하며 영어에 우선 최적화됐습니다.",
+            "두 모델 모두 암묵적 문맥 캐싱을 지원하며 캐시 입력 토큰 요금은 95% 할인됩니다."
+          ],
+          "conditions": "발표일부터 Google AI Studio와 Live Interactions API에서 이용할 수 있습니다. 모바일 Gemini Live에는 Live 1이 제공됩니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+              "label": "Google — Gemini Live 1·Duplex 1"
+            }
+          ],
+          "evidence": "Dec16 original: language,voices,API,mobile and caching pricing checked."
+        },
+        {
+          "event_id": "openai-skydive-2026-12-14",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-14",
+          "headline": "OpenAI Skydive, 말과 글로 Mac 앱 조작",
+          "bullets": [
+            "화면을 보며 클릭·입력·앱 이동을 수행하고 화면 위에 설명을 표시합니다.",
+            "진행 중 방향을 바꾸거나 마우스로 직접 제어할 수 있습니다.",
+            "실행과 청취가 기존 ChatGPT·Codex 사용량을 함께 소모합니다."
+          ],
+          "conditions": "최신 macOS 앱에서 Pro는 EEA·영국·스위스를 제외하고, Business Premium은 전 세계에 순차 제공합니다. Pro 500만 Fastest 속도를 지원하며 사용량 소모가 더 큽니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/meet-skydive/",
+              "label": "OpenAI — Skydive"
+            }
+          ],
+          "evidence": "Dec14 original availability,usage and stop controls checked.",
+          "outlook": "Windows와 제외 지역의 Pro 제공은 회사가 추진 중인 계획이며 출시일은 명시하지 않았습니다."
+        },
+        {
+          "event_id": "openai-chat-work-unified-2026-12-14",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-14",
+          "headline": "ChatGPT, Chat·Work 통합과 Codex 사용량 공유",
+          "bullets": [
+            "Chat·Work 탭을 없애고 한 대화에서 작업합니다.",
+            "중간 이상 추론에서는 클라우드 파일 편집과 내장 브라우저 작업을 지원합니다.",
+            "ChatGPT·Codex 사용량을 통합하며 Instant 텍스트 대화는 한도 도달 후에도 무제한입니다."
+          ],
+          "conditions": "Plus·Pro·Business의 모바일·웹·데스크톱에 순차 제공. Enterprise는 관리자 지정 역할 대상 베타로 시작합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Chat·Work 통합",
+              "entry": "2026-12-14 Chat and Work are now in one place"
+            }
+          ],
+          "evidence": "Dec14 entry: rollout and shared usage confirmed."
+        },
+        {
+          "event_id": "openai-dots-expanded-access-2026-12-02",
+          "revision": "plus-outbound-2026-12-15",
+          "category": "종합",
+          "announced_on": "2026-12-15",
+          "headline": "dot 이메일, Plus 지원과 타인에게 보내기 확대",
+          "bullets": [
+            "Plus에도 dot 전용 이메일을 순차 제공합니다.",
+            "Plus·Pro·Business는 타인에게 메일을 보내고 답장을 받을 수 있습니다.",
+            "지시는 소유자만 내리며, 내용·수신자를 이미 승인했다면 재확인 없이 전송합니다."
+          ],
+          "conditions": "기본적으로 소유자를 CC에 포함합니다. Enterprise는 소유자에게서만 수신하고 To·Cc 대상에게 답장할 수 있으며 관리자가 미리보기를 켜야 합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — dot 이메일 확대",
+              "entry": "2026-12-15 Email your dot on ChatGPT Plus"
+            }
+          ],
+          "evidence": "Dec15 entry compared with Dec8 published limits.",
+          "change": "지난 호의 이메일 기능에서 Plus 지원과 타인에게 보내기·답장 수신으로 범위가 확대됐습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/50"
+        },
+        {
+          "event_id": "openai-read-aloud-voices-2026-12-15",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-15",
+          "headline": "ChatGPT 읽어주기 음성 교체, 기존 모델은 1월 5일 종료",
+          "bullets": [
+            "개선된 읽어주기 음성을 순차 제공합니다.",
+            "웹 설정에서 Legacy를 선택하면 21일간 기존 음성을 쓸 수 있습니다.",
+            "2027년 1월 5일 Legacy와 선택 설정을 없애고 새 모델로 전환합니다."
+          ],
+          "conditions": "설정은 웹의 Settings → Voice → Read Aloud → Model에 있으며 선택은 모든 기기에 적용됩니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Read Aloud 음성",
+              "entry": "2026-12-15 Updated voices in Read Aloud"
+            }
+          ],
+          "evidence": "Dec15 entry; retirement date is announced schedule."
+        },
+        {
+          "event_id": "meta-muse-india-2026-12-15",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-15",
+          "headline": "Meta Muse, 인도 출시와 현지 서비스 연결",
+          "bullets": [
+            "인도에서 개인 AI 에이전트 Muse를 출시했습니다.",
+            "Zomato·Swiggy·MakeMyTrip 등 현지 서비스의 주문·여행 업무를 지원합니다.",
+            "이메일 전송·구매·예약 등 중요한 행동 전에 승인을 받습니다."
+          ],
+          "conditions": "인도의 18세 이상 이용자에게 iOS·WhatsApp으로 제공합니다. 연결 서비스와 접근 권한은 이용자가 정합니다.",
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+              "label": "Meta — Muse 인도 출시"
+            },
+            {
+              "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+              "label": "Meta — 인도 연결 서비스"
+            }
+          ],
+          "evidence": "Dec15 launch and connector announcements consolidated.",
+          "outlook": "Android는 추후 제공 예정이며 발표문에 날짜는 없습니다."
+        }
+      ],
+      "started_at": "2026-12-17T11:04:27.621182+09:00",
+      "body_sha256": "1a3ae13eaddc2f7e336e2cd8bcf3e2bd3f5ab8158991bb5c4e569154e9e4a871"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
