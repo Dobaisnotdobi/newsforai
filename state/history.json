@@ -1472,6 +1472,65 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
+    },
+    {
+      "event_id": "google-lyria-4-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "label": "Google — Lyria 4"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57"
+    },
+    {
+      "event_id": "suno-v6-1-2026-12-14",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+          "label": "Suno — v6.1·v6.1-wild"
+        }
+      ],
+      "article_source_aliases": [
+        "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57"
+    },
+    {
+      "event_id": "mirelo-sfx-platforms-2026-12-12",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Mirelo SFX 2.0",
+          "entry": "2026-12-12 Mirelo SFX 2.0"
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Mirelo SFX 2.1",
+          "entry": "2026-12-15 Mirelo SFX 2.1"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57"
+    },
+    {
+      "event_id": "runway-ace-music-1-2026-12-16",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — ACE Music 1.0",
+          "entry": "2026-12-16 ACE Music 1.0"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57"
     }
   ],
   "publications": [
@@ -4089,9 +4148,7 @@
       "confirmed_at": "2026-12-17T11:04:52.295052+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-17-weekly",
       "category": "음악",
@@ -4188,9 +4245,16 @@
         }
       ],
       "started_at": "2026-12-17T11:05:11.350125+09:00",
-      "body_sha256": "973e0f921489ba252ca0ad66ef1aa5893894a4b68cba4dfff191c4b22ec9bcf6"
+      "body_sha256": "973e0f921489ba252ca0ad66ef1aa5893894a4b68cba4dfff191c4b22ec9bcf6",
+      "article_id": "57",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/57",
+      "posted_at": "2026-12-17T11:05:13.827270+09:00",
+      "confirmed_at": "2026-12-17T11:05:13.827285+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
