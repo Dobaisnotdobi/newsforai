@@ -4091,7 +4091,106 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-17-weekly",
+      "category": "음악",
+      "title": "🎵 음악 AI 뉴스레터 — Lyria 4, 곡 구성 계획부터 구간·악기 편집까지 외 3건",
+      "items": [
+        {
+          "event_id": "google-lyria-4-2026-12-15",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-15",
+          "headline": "Lyria 4, 곡 구성 계획부터 구간·악기 편집까지",
+          "bullets": [
+            "곡 구조·템포·악기·가사를 계획한 뒤 45초~5분 음악을 생성합니다.",
+            "자신의 녹음을 바탕으로 편곡하거나 특정 구간·악기를 수정합니다.",
+            "48kHz 출력과 가사 번역을 지원하며 SynthID 워터마크를 적용합니다."
+          ],
+          "conditions": "Flow Music·Gemini API·AI Studio에 제공됩니다. Gemini 앱은 자격을 갖춘 AI Ultra 구독자용 초기 미리보기이며 편집 기능은 아직 예정입니다. API·AI Studio는 악기 업로드를 지원하고 보컬 업로드는 예정입니다. Gemini for business는 비공개 미리보기입니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "label": "Google — Lyria 4"
+            }
+          ],
+          "evidence": "Dec15 original availability distinctions checked.",
+          "outlook": "Gemini 앱 편집·이용 대상 확대와 API 보컬 업로드 등은 향후 계획입니다."
+        },
+        {
+          "event_id": "suno-v6-1-2026-12-14",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-14",
+          "headline": "Suno v6.1·v6.1-wild, 보컬과 제작 지시 개선",
+          "bullets": [
+            "보컬·악기 선명도와 긴 곡의 음질 일관성을 개선했다고 밝혔습니다.",
+            "MIDI 입력과 구간별 상세 지시를 더 잘 따르도록 조정했습니다.",
+            "대괄호 제작 지시와 듀엣의 파트 전환을 개선했습니다.",
+            "v6.1-wild는 멜로디 다양성을 늘리는 방향으로 조정했습니다."
+          ],
+          "conditions": "발표일부터 구독자에게 순차 제공합니다. 성능 개선은 Suno의 설명이며 지역별 일정은 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+              "label": "Suno — v6.1·v6.1-wild"
+            }
+          ],
+          "evidence": "Dec14 original subscriber rollout and model changes checked."
+        },
+        {
+          "event_id": "mirelo-sfx-platforms-2026-12-12",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-12",
+          "headline": "Mirelo SFX, 영상 효과음 생성·보정 확대",
+          "bullets": [
+            "Higgsfield SFX 2.0은 최대 10분 영상에서 효과음·환경음·음악을 만듭니다.",
+            "음악은 기본 꺼짐이며 BG music을 1 이상으로 설정해야 합니다.",
+            "12월 15일 Runway SFX 2.1은 대사를 유지한 음향 보강과 배경음악 제거를 지원합니다."
+          ],
+          "conditions": "Higgsfield Audio → SFX에서 이용하며 해당 공지는 플랜을 명시하지 않았습니다. Runway 2.1은 유료 플랜 대상입니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Mirelo SFX 2.0",
+              "entry": "2026-12-12 Mirelo SFX 2.0"
+            },
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — Mirelo SFX 2.1",
+              "entry": "2026-12-15 Mirelo SFX 2.1"
+            }
+          ],
+          "evidence": "Boundary-date unrecorded item included; distinct platform versions explicitly separated."
+        },
+        {
+          "event_id": "runway-ace-music-1-2026-12-16",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-16",
+          "headline": "Runway ACE Music 1.0, 음악 생성과 MIDI 변환",
+          "bullets": [
+            "다양한 스타일의 음악을 생성합니다.",
+            "MP3·WAV·FLAC으로 내보냅니다.",
+            "Transcribe Music으로 코드표·악보·MIDI를 만듭니다."
+          ],
+          "conditions": "Runway 유료 플랜 대상입니다.",
+          "sources": [
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — ACE Music 1.0",
+              "entry": "2026-12-16 ACE Music 1.0"
+            }
+          ],
+          "evidence": "Dec16 Paid Plans entry checked."
+        }
+      ],
+      "started_at": "2026-12-17T11:05:11.350125+09:00",
+      "body_sha256": "973e0f921489ba252ca0ad66ef1aa5893894a4b68cba4dfff191c4b22ec9bcf6"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
