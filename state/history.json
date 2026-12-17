@@ -4254,7 +4254,99 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-17-weekly",
+      "category": "기타",
+      "title": "🛠️ 기타 AI 뉴스레터 — Gemini Titanium, 승인 파트너용 사이버 방어 모델 외 3건",
+      "items": [
+        {
+          "event_id": "google-gemini-titanium-2026-12-16",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-16",
+          "headline": "Gemini Titanium, 승인 파트너용 사이버 방어 모델",
+          "bullets": [
+            "취약점 발견·검증·패치와 보안 운영 등을 위한 모델입니다.",
+            "Google 일부 팀에서 도입을 시작했습니다.",
+            "Fairwind 프로그램에 심사를 강화한 Beacon 등급을 신설했습니다."
+          ],
+          "conditions": "Fairwind Beacon의 승인된 파트너에게 제공하며 추가 검증과 보안 통제가 필요합니다. 일반 공개 모델로 발표한 것은 아닙니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "label": "Google — Gemini Titanium"
+            }
+          ],
+          "evidence": "Dec16 original approved-partner availability verified."
+        },
+        {
+          "event_id": "google-gemini-decision-2-2026-12-15",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-15",
+          "headline": "Gemini Decision 2, 멀티모달 판단 API 출시",
+          "bullets": [
+            "텍스트·이미지·음성·영상·PDF를 정해진 질문에 따라 점수화합니다.",
+            "최대 256K 문맥의 평가와 검색 결과 순위화를 지원합니다.",
+            "Google은 이전 모델보다 정확도와 지연시간이 개선됐다고 밝혔습니다."
+          ],
+          "conditions": "Google AI Studio의 Gemini Decisions API에서 제공하며 Gemini for business는 공개 미리보기입니다. 입력 100만 토큰당 $0.10, 출력 토큰 요금은 $0입니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+              "label": "Google — Gemini Decision 2"
+            }
+          ],
+          "evidence": "Dec15 original API price and preview status checked."
+        },
+        {
+          "event_id": "anthropic-mhs-arm-2026-12-16",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-16",
+          "headline": "Anthropic·Arm, AI 에이전트의 장비 제어 표준 확대",
+          "bullets": [
+            "MHS는 장치별 안전 한도를 두고 에이전트가 물리 장비를 제어하게 합니다.",
+            "Arm과 네트워크상의 여러 장치를 찾고 제어하는 기능을 확장했습니다.",
+            "메모리·전력이 제한된 센서까지 적용 범위를 넓혔습니다."
+          ],
+          "conditions": "현재 연구 미리보기이며 파트너와 시험·개선 중입니다.",
+          "sources": [
+            {
+              "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "label": "Anthropic — MHS·Arm"
+            }
+          ],
+          "evidence": "Dec16 original separates current research preview from future integrations.",
+          "outlook": "오픈소스 공개를 준비 중입니다. AWS Strands Agents 지원 추가와 장비·클라우드 업체의 통합은 진행·검토 단계로 소개했습니다."
+        },
+        {
+          "event_id": "runway-agent-3d-modeling-2026-12-15",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-15",
+          "headline": "Runway Agent, 사진·스케치로 3D 모델 제작",
+          "bullets": [
+            "사진·스케치·텍스트를 재사용 가능한 3D 모델로 만듭니다.",
+            "생성된 측면을 후속 생성의 참조로 씁니다.",
+            "모델을 내려받아 게임·3D 프린팅 등에 활용합니다."
+          ],
+          "conditions": "Runway 유료 플랜 대상입니다.",
+          "sources": [
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — Agent 3D Modeling",
+              "entry": "2026-12-15 3D Modeling in Runway Agent"
+            }
+          ],
+          "evidence": "Dec15 Paid Plans entry; distinct from older MCP integration."
+        }
+      ],
+      "started_at": "2026-12-17T11:05:32.846011+09:00",
+      "body_sha256": "e3737fa86f555a10f64bb315677b30f8f5b1cc8ac45b12d9eea17656898838be"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
