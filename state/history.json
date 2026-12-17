@@ -3928,7 +3928,106 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-17-weekly",
+      "category": "영상",
+      "title": "🎬 영상 AI 뉴스레터 — Muse Video 2·Image 2, 영상과 이미지 제작 동시 강화 외 3건",
+      "items": [
+        {
+          "event_id": "meta-muse-image-video-2-2026-12-16",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-16",
+          "headline": "Muse Video 2·Image 2, 영상과 이미지 제작 동시 강화",
+          "bullets": [
+            "Video 2는 소리가 동기화된 최대 30초 클립을 만들고 여러 장면을 이어줍니다.",
+            "클립 연장과 이미지·영상 참조를 지원합니다.",
+            "Image 2는 이미지 생성·편집과 영상 키프레임 수정을 지원합니다.",
+            "생성 이미지·영상에는 Content Seal 워터마크를 넣습니다."
+          ],
+          "conditions": "Muse·Meta AI와 Meta Model API·Muse Code에서 활용합니다. Instagram·Edits 및 Meta AI 채팅에도 적용하며 구체적 요금·지역은 발표문에 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+              "label": "Meta — Muse Video 2·Image 2"
+            }
+          ],
+          "evidence": "Dec16 single announcement; image/video kept together to avoid cross-category duplicate.",
+          "outlook": "광고용 Advantage+ creative·Ads Creative Studio 활용과 앱 내 추가 확대는 회사 계획입니다."
+        },
+        {
+          "event_id": "kling-4-5-preview-platforms-2026-12-14",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-14",
+          "headline": "Kling 4.5 Preview, Higgsfield·Runway에 도입",
+          "bullets": [
+            "Higgsfield에서 3~45초 영상과 6가지 화면비를 지원합니다.",
+            "이야기 개요를 장면으로 나누고 480p 초안에서 1080p 결과로 발전시킵니다.",
+            "영상과 대사·음악·효과음을 함께 생성하며 26개 언어를 지원합니다."
+          ],
+          "conditions": "Higgsfield는 12월 14일 모든 유료 플랜, Runway는 12월 15일 유료 플랜에 도입했습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Kling 4.5 Preview",
+              "entry": "2026-12-14 Kling 4.5 Preview"
+            },
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — Kling 4.5 Preview",
+              "entry": "2026-12-15 Kling 4.5 Preview"
+            }
+          ],
+          "evidence": "Dated platform entries consolidated; detailed specs attributed to Higgsfield."
+        },
+        {
+          "event_id": "elevenlabs-dubbing-2-5-2026-12-15",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-15",
+          "headline": "Eleven Dubbing 2.5, 노래까지 다국어 더빙",
+          "bullets": [
+            "90개 이상 언어에서 원래 화자의 감정과 목소리를 살리는 더빙을 지원합니다.",
+            "영상·음원 전체 믹스를 넣어 노래 보컬도 현지화합니다.",
+            "반주를 유지하며 리듬·음높이에 맞춰 보컬을 처리합니다."
+          ],
+          "conditions": "발표일부터 ElevenCreative·ElevenAPI·ElevenMusic에서 제공합니다. Enterprise API는 대본 편집·음성 재생성·복제 강도 조절·다중 화자 처리를 지원합니다.",
+          "sources": [
+            {
+              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+              "label": "ElevenLabs — Dubbing 2.5"
+            }
+          ],
+          "evidence": "Dec15 original; availability and Enterprise-only editing controls checked."
+        },
+        {
+          "event_id": "runway-mcp-character-swap-2026-12-15",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-15",
+          "headline": "Runway MCP, 참조 이미지로 영상 인물 교체",
+          "bullets": [
+            "MCP에 영상과 참조 이미지를 입력합니다.",
+            "참조 캐릭터로 피사체를 바꾸도록 요청합니다.",
+            "영상 캐릭터 교체 작업을 MCP에서 수행합니다."
+          ],
+          "conditions": "Runway 유료 플랜 대상입니다.",
+          "sources": [
+            {
+              "url": "https://runway.com/changelog",
+              "label": "Runway — Character Swap",
+              "entry": "2026-12-15 Character Swap in Runway MCP"
+            }
+          ],
+          "evidence": "Dated Dec15 Paid Plans entry checked."
+        }
+      ],
+      "started_at": "2026-12-17T11:04:49.733636+09:00",
+      "body_sha256": "890229651e624d20b2aeeddc39a807fb4000ef5f2dc335ade1029989c4109d40"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
