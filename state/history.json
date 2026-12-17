@@ -1413,6 +1413,65 @@
         "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/55"
+    },
+    {
+      "event_id": "meta-muse-image-video-2-2026-12-16",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "label": "Meta — Muse Video 2·Image 2"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
+    },
+    {
+      "event_id": "kling-4-5-preview-platforms-2026-12-14",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Kling 4.5 Preview",
+          "entry": "2026-12-14 Kling 4.5 Preview"
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Kling 4.5 Preview",
+          "entry": "2026-12-15 Kling 4.5 Preview"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
+    },
+    {
+      "event_id": "elevenlabs-dubbing-2-5-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+          "label": "ElevenLabs — Dubbing 2.5"
+        }
+      ],
+      "article_source_aliases": [
+        "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
+    },
+    {
+      "event_id": "runway-mcp-character-swap-2026-12-15",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://runway.com/changelog",
+          "label": "Runway — Character Swap",
+          "entry": "2026-12-15 Character Swap in Runway MCP"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
     }
   ],
   "publications": [
@@ -3926,9 +3985,7 @@
       "confirmed_at": "2026-12-17T11:04:30.505375+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-17-weekly",
       "category": "영상",
@@ -4025,9 +4082,16 @@
         }
       ],
       "started_at": "2026-12-17T11:04:49.733636+09:00",
-      "body_sha256": "890229651e624d20b2aeeddc39a807fb4000ef5f2dc335ade1029989c4109d40"
+      "body_sha256": "890229651e624d20b2aeeddc39a807fb4000ef5f2dc335ade1029989c4109d40",
+      "article_id": "56",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56",
+      "posted_at": "2026-12-17T11:04:52.295038+09:00",
+      "confirmed_at": "2026-12-17T11:04:52.295052+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
