@@ -2,18 +2,18 @@
   "schema_version": 1,
   "last_successful_collection_at": null,
   "source_checkpoints": {
-    "https://openai.com/news/": "2026-12-17T11:03:52+09:00",
-    "https://www.anthropic.com/news": "2026-12-17T11:03:52+09:00",
-    "https://deepmind.google/blog/": "2026-12-17T11:03:52+09:00",
-    "https://www.microsoft.com/en-us/copilot/blog/": "2026-12-17T11:03:52+09:00",
-    "https://ai.meta.com/blog/": "2026-12-17T11:03:52+09:00",
-    "https://higgsfield.ai/creator-hub/changelog": "2026-12-17T11:03:52+09:00",
-    "https://runway.com/changelog": "2026-12-17T11:03:52+09:00",
-    "https://suno.com/blog": "2026-12-17T11:03:52+09:00",
-    "https://www.udio.com/blog": "2026-12-17T11:03:52+09:00",
-    "https://elevenlabs.io/blog": "2026-12-17T11:03:52+09:00",
-    "https://cursor.com/changelog": "2026-12-17T11:03:52+09:00",
-    "https://lumalabs.ai/news": "2026-12-17T11:03:52+09:00"
+    "https://openai.com/news/": "2026-12-24T17:54:39+09:00",
+    "https://www.anthropic.com/news": "2026-12-24T17:54:39+09:00",
+    "https://deepmind.google/blog/": "2026-12-24T17:54:39+09:00",
+    "https://www.microsoft.com/en-us/copilot/blog/": "2026-12-24T17:54:39+09:00",
+    "https://ai.meta.com/blog/": "2026-12-24T17:54:39+09:00",
+    "https://higgsfield.ai/creator-hub/changelog": "2026-12-24T17:54:39+09:00",
+    "https://runway.com/changelog": "2026-12-24T17:54:39+09:00",
+    "https://suno.com/blog": "2026-12-24T17:54:39+09:00",
+    "https://www.udio.com/blog": "2026-12-24T17:54:39+09:00",
+    "https://elevenlabs.io/blog": "2026-12-24T17:54:39+09:00",
+    "https://cursor.com/changelog": "2026-12-24T17:54:39+09:00",
+    "https://lumalabs.ai/news": "2026-12-24T17:54:39+09:00"
   },
   "announcements": [
     {
@@ -5526,5 +5526,5 @@
       }
     }
   ],
-  "last_processed_issue": "2026-12-17-weekly"
+  "last_processed_issue": "2026-12-24-weekly"
 }
