@@ -1766,6 +1766,134 @@
         "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/61"
+    },
+    {
+      "event_id": "openai-financial-services-2026-12-22",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "label": "OpenAI — 금융 서비스 업데이트"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/chatgpt-financial-services-updates"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "openai-gpt-6-2-cyber-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "label": "OpenAI — GPT-6.2 Cyber·Daybreak"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "anthropic-conjectures-2026-12-17",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/conjectures",
+          "label": "Anthropic — Claude Conjectures"
+        }
+      ],
+      "article_source_aliases": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "google-security-oversight-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "label": "Google DeepMind — 보안 감독 에이전트"
+        }
+      ],
+      "article_source_aliases": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "luma-build-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://lumalabs.ai/news/introducing-luma-build",
+          "label": "Luma — Luma Build"
+        }
+      ],
+      "article_source_aliases": [
+        "https://lumalabs.ai/news/introducing-luma-build"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "openai-intel-mac-support-2026-12-18",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Intel Mac 지원 종료 발표",
+          "entry": "2026-12-18 Support for Intel-based Macs ends January 15, 2027"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+          "label": "OpenAI — Intel Mac 지원 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "openai-dot-meetings-2026-12-22",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — dot 회의 지원",
+          "entry": "2026-12-22 Your dot can follow along in meetings"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "openai-dot-apple-watch-2026-12-17",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — Apple Watch의 dot",
+          "entry": "2026-12-17 Your dot on Apple Watch"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "openai-iphone-app-connections-2026-12-17",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "label": "OpenAI — 아이폰 앱 연결",
+          "entry": "2026-12-17 Use Reminders, Contacts, Home and Alarms on iPhone"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
     }
   ],
   "publications": [
@@ -4890,9 +5018,7 @@
       "confirmed_at": "2026-12-24T17:56:08.835890+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-24-weekly",
       "category": "기타",
@@ -5088,9 +5214,16 @@
         }
       ],
       "started_at": "2026-12-24T17:56:28.536400+09:00",
-      "body_sha256": "e6b022ddf7d3791fd4d197fea47cbf4f9fbff38b822986818d2a2e482dbe53bf"
+      "body_sha256": "e6b022ddf7d3791fd4d197fea47cbf4f9fbff38b822986818d2a2e482dbe53bf",
+      "article_id": "62",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62",
+      "posted_at": "2026-12-24T17:56:31.426821+09:00",
+      "confirmed_at": "2026-12-24T17:56:31.426838+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
