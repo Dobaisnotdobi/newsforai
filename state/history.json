@@ -4765,7 +4765,82 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-24-weekly",
+      "category": "음악",
+      "title": "🎵 음악 AI 뉴스레터 — Suno Studio 2.1, 보컬 튜닝·영상 트랙 도입 외 2건",
+      "items": [
+        {
+          "event_id": "suno-studio-2-1-2026-12-21",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-21",
+          "headline": "Suno Studio 2.1, 보컬 튜닝·영상 트랙 도입",
+          "bullets": [
+            "Vocal Tune에 실시간 Live와 마무리용 Quality 모드를 추가했습니다.",
+            "Actions는 선택한 작업에 맞는 제작·편집 기능을 제시합니다.",
+            "Video Tracks로 영상과 음악을 같은 타임라인에서 동기 재생합니다."
+          ],
+          "conditions": "Suno Studio에 도입된 기능입니다. 발표문은 이용 요금제·지역 제한을 별도로 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://suno.com/blog/studio-2-1",
+              "label": "Suno — Studio 2.1"
+            }
+          ],
+          "evidence": "Dec21 original three features and vocal modes checked."
+        },
+        {
+          "event_id": "suno-spin-2026-12-17",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-17",
+          "headline": "Suno Spin, 곡 분위기와 악기를 실시간 조정",
+          "bullets": [
+            "분위기·장르 또는 자신의 곡·앨범·재생목록에서 시작합니다.",
+            "보컬·템포·가사와 악기 강도를 조정합니다.",
+            "변경을 모아 Done을 누르면 다음 곡에 반영합니다."
+          ],
+          "conditions": "최신 iOS·Android Suno 앱에서 이용합니다. 모든 플랜에 매월 갱신되는 Spin 사용량이 있으며 곡 생성 크레딧과 별도입니다.",
+          "sources": [
+            {
+              "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+              "label": "Suno — Spin"
+            }
+          ],
+          "evidence": "Dec17 original monthly allowance separate from credits verified."
+        },
+        {
+          "event_id": "openai-sound-generation-2026-12-23",
+          "revision": "launch",
+          "category": "음악",
+          "announced_on": "2026-12-23",
+          "headline": "ChatGPT·Codex, 효과음·배경음·음성 생성 도입",
+          "bullets": [
+            "텍스트 설명으로 스테레오 효과음·환경음·연주 음악·음성을 생성합니다.",
+            "영상·게임 등 프로젝트에 소리를 겹치고 시점·크기를 조정할 수 있습니다.",
+            "노래·가창·음성 복제와 오디오 입력은 지원하지 않습니다."
+          ],
+          "conditions": "전 세계 유료 ChatGPT 플랜의 웹·데스크톱에 제공하며 사용량 한도가 적용됩니다. ChatGPT는 높은 추론이 필요하고 Instant·API에서는 제공하지 않습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — 소리 생성 출시",
+              "entry": "2026-12-23 Add sound to your projects in ChatGPT and Codex"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+              "label": "OpenAI — 소리 생성 조건"
+            }
+          ],
+          "evidence": "Dec23 release date; dedicated help page verifies limitations."
+        }
+      ],
+      "started_at": "2026-12-24T17:56:06.498528+09:00",
+      "body_sha256": "46bc9e256f4cf190d667d1d060541ed6397cbf492ee91853cd28b0697cc1c411"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
