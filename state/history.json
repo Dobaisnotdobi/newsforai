@@ -4406,7 +4406,148 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-24-weekly",
+      "category": "종합",
+      "title": "🤖 종합 AI 뉴스레터 — Claude Opus·Sonnet 5.6, 코딩·시각 작업 강화 외 5건",
+      "items": [
+        {
+          "event_id": "anthropic-opus-sonnet-5-6-2026-12-21",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-21",
+          "headline": "Claude Opus·Sonnet 5.6, 코딩·시각 작업 강화",
+          "bullets": [
+            "Opus는 복잡한 코딩·문서·공간 이해를, Sonnet은 일상·대량 업무를 개선했다고 밝혔습니다.",
+            "무료 Claude의 기본 모델은 Sonnet 5.6으로 바뀝니다.",
+            "Claude Duet에 순차 적용하며 3D Builds 아티팩트를 도입했습니다.",
+            "API 추론은 항상 켜져 있으며 끄는 요청은 오류를 반환합니다."
+          ],
+          "conditions": "유료 Claude 플랜과 Claude Platform·AWS·Google Cloud·Microsoft Foundry에서 제공합니다. API 100만 토큰당 Opus 입력 $4·출력 $20, Sonnet 입력 $2·출력 $10입니다. 대상 Pro·Max·Ultra·Team·좌석형 Enterprise는 2027년 1월 3일 오후 4시 PT까지 사용량이 최대 2배이며, 계정·조직이 12월 21일 오전 10시 PT 전에 생성돼 있어야 합니다.",
+          "sources": [
+            {
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "label": "Anthropic — Opus·Sonnet 5.6"
+            }
+          ],
+          "evidence": "Dec21 original model rollout, prices, always-on thinking and holiday eligibility checked."
+        },
+        {
+          "event_id": "google-gemini-helium-2026-12-18",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-18",
+          "headline": "Gemini Helium, 대량 작업용 모델과 사이버용 접근 확대",
+          "bullets": [
+            "다단계 업무·코딩·병렬 에이전트용 모델을 출시했습니다.",
+            "100만 토큰 문맥과 API의 minimal 추론 단계를 지원합니다.",
+            "Google은 Hydrogen보다 출력 토큰과 지연시간을 줄였다고 밝혔습니다.",
+            "12월 23일 추가 발표로 승인된 Fairwind 계정에 사이버 방어용 Helium을 제공합니다."
+          ],
+          "conditions": "API 100만 토큰당 입력 $1.50·출력 $7.50입니다. Gemini API·AI Studio·Antigravity·Gemini for business·Gemini 앱에 순차 제공하며 검색 AI Mode는 AI Pro·Ultra 대상입니다.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "label": "Google — Gemini Helium 및 12월 23일 추가 안내"
+            }
+          ],
+          "evidence": "Dec18 publication and Dec23 editor note combined into one not-yet-published event."
+        },
+        {
+          "event_id": "openai-voyager-gpt-ada-2026-12-21",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-21",
+          "headline": "OpenAI Voyager, 기업·연구기관에 GPT-Ada 조기 접근",
+          "bullets": [
+            "차세대 AI 기능을 파트너와 함께 개발·적용하는 프로그램을 공개했습니다.",
+            "첫 제공 모델은 GPT-Ada이며 소프트웨어·설계 작업 사례를 소개했습니다.",
+            "코드와 전문 3D 도구를 이용한 편집 가능한 애니메이션·게임 제작 시연도 공개했습니다."
+          ],
+          "conditions": "선정된 기업·연구기관의 조기 접근 프로그램입니다. 관심 조직은 공식 페이지에서 참여를 문의할 수 있으며 일반 ChatGPT 전체 공개나 일반 API 요금은 발표하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/voyager/",
+              "label": "OpenAI — Voyager"
+            },
+            {
+              "url": "https://openai.com/index/next-generation-game-development/",
+              "label": "OpenAI — 게임 제작 시연"
+            },
+            {
+              "url": "https://openai.com/index/animating-worlds/",
+              "label": "OpenAI — 애니메이션 시연"
+            }
+          ],
+          "evidence": "RSS dates Dec21 launch/game and Dec23 animation; demonstrations consolidated with program rather than separate release claims."
+        },
+        {
+          "event_id": "openai-gpt-live-1-2-2026-12-18",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-18",
+          "headline": "GPT-Live 1.2, 보고·듣고·말하는 실시간 대화",
+          "bullets": [
+            "영상과 음성을 동시에 처리하는 새 음성 모델을 출시했습니다.",
+            "15개 음성을 추가해 총 11개 언어·41개 음성을 제공합니다.",
+            "유료 플랜은 Live 1.2, Free·Go는 오디오 전용 Quip을 기본으로 사용합니다."
+          ],
+          "conditions": "Plus·Pro·Business·Enterprise의 ChatGPT·Codex·Dots에 적용합니다. 실시간 영상·화면 공유는 iOS·Android ChatGPT 앱에서 제공하며 API도 지원합니다. 빠른 움직임이나 작은 글자를 잘못 인식할 수 있습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "label": "OpenAI — GPT-Live 1.2"
+            }
+          ],
+          "evidence": "Dec18 original Availability section and Quip distinctions checked."
+        },
+        {
+          "event_id": "meta-muse-network-2026-12-21",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-21",
+          "headline": "Muse Network, 개인 AI끼리 일정·프로젝트 협업",
+          "bullets": [
+            "신뢰하는 사람의 Muse와 연결해 일정·계획·후속 업무를 조율합니다.",
+            "Spaces를 공유해 여행 계획이나 공동 작업을 진행합니다.",
+            "연결 상대와 공유 범위를 정하고 에이전트 대화를 실시간 확인할 수 있습니다."
+          ],
+          "conditions": "Muse 앱의 Network에서 초대하고 상대가 수락하면 연결됩니다. 허용 범위 밖의 정보 공유는 확인을 요청합니다.",
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+              "label": "Meta — Muse Network"
+            }
+          ],
+          "evidence": "Dec21 original invitation,sharing controls and availability checked.",
+          "outlook": "Muse 제공 지역 전반으로 제공하며 WhatsApp에서도 지원할 예정이라고 밝혔습니다."
+        },
+        {
+          "event_id": "anthropic-ai-research-safeguards-2026-12-18",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-18",
+          "headline": "Anthropic, LLM 사전학습 연구 이용 제한 확대",
+          "bullets": [
+            "다음 Opus부터 LLM 사전학습 관련 연구를 차단한다고 발표했습니다.",
+            "일반 코딩과 비LLM 기계학습은 제한 대상으로 삼지 않는다고 설명했습니다.",
+            "차단 여부를 표시하고 앱에서는 이전 모델로 전환하며 API는 선택적으로 전환을 설정합니다."
+          ],
+          "conditions": "모든 사용자에게 기본 적용하는 정책입니다. 관련 없는 작업도 잘못 차단될 수 있다고 밝혔습니다. 12월 21일 Opus 5.6 발표에서도 사전학습 분야 보호조치를 확인했습니다.",
+          "sources": [
+            {
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "label": "Anthropic — AI 연구 보호조치 확대"
+            }
+          ],
+          "evidence": "Dec18 policy scope and visible fallback read; Dec21 launch confirms safeguards without technical attack details."
+        }
+      ],
+      "started_at": "2026-12-24T17:55:22.054276+09:00",
+      "body_sha256": "ab6921e6ae94e01c9cff1f6a175ae059ecebbb92cdfd0e95f61311a761e0713f"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
