@@ -4646,7 +4646,82 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-24-weekly",
+      "category": "영상",
+      "title": "🎬 영상 AI 뉴스레터 — Higgsfield Anime Studio, 대본에서 애니메이션 제작 외 2건",
+      "items": [
+        {
+          "event_id": "higgsfield-anime-studio-2026-12-19",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-19",
+          "headline": "Higgsfield Anime Studio, 대본에서 애니메이션 제작",
+          "bullets": [
+            "대본·만화·아이디어로 소리 포함 3~45초 장면을 만듭니다.",
+            "30개 이상 스타일과 일본어·영어 음성을 설정합니다.",
+            "PDF·TXT·Fountain 대본을 회차·장면으로 나눕니다."
+          ],
+          "conditions": "480p·1080p 영상과 1K·2K·4K 캐릭터·배경·소품 이미지를 지원합니다. MCP의 /anime-studio도 제공하며 플랜 조건은 공지에 명시되지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Anime Studio",
+              "entry": "2026-12-19 Anime Studio"
+            }
+          ],
+          "evidence": "Dated Dec19 official changelog reviewed."
+        },
+        {
+          "event_id": "higgsfield-seedance-2-6-2026-12-18",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-18",
+          "headline": "Seedance 2.6·Flash, 영상 연장·편집 지원",
+          "bullets": [
+            "4~30초 영상과 소리를 함께 생성합니다.",
+            "참조 입력·영상 연장·영상 편집을 지원합니다.",
+            "원본 앞에 Prequel, 뒤에 Sequel을 추가합니다."
+          ],
+          "conditions": "일반 모델은 이미지 30·영상 10·음성 10개 참조와 최대 4K, Flash는 각각 10·5·5개와 최대 1080p입니다. 최소 720p이며 Draft는 없습니다. 플랜 조건은 명시되지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Seedance 2.6·Flash",
+              "entry": "2026-12-18 Seedance 2.6 and Seedance 2.6 Flash"
+            }
+          ],
+          "evidence": "Dec18 changelog limits verified separately for normal and Flash."
+        },
+        {
+          "event_id": "kling-4-5-preview-platforms-2026-12-14",
+          "revision": "reference-images-2026-12-17",
+          "category": "영상",
+          "announced_on": "2026-12-17",
+          "headline": "Kling 4.5 Preview, 참조 이미지 모드 추가",
+          "bullets": [
+            "최대 6개 이미지를 @로 지정해 참조합니다.",
+            "Director는 장면·카메라 세부를 보완합니다.",
+            "Precision은 입력 지시를 그대로 따르도록 설계됐습니다."
+          ],
+          "conditions": "Higgsfield의 Video → Kling 4.5 Preview → Reference에서 사용합니다. 3~45초, 1080p 또는 480p Draft를 지원합니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Kling 참조 모드",
+              "entry": "2026-12-17 Kling 4.5 Preview now generates from reference images"
+            }
+          ],
+          "evidence": "Dec17 boundary entry absent from prior issue; same event ID retained.",
+          "change": "지난 호의 초기 도입 이후 Reference 모드와 Director·Precision 선택이 추가됐습니다.",
+          "previous_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/56"
+        }
+      ],
+      "started_at": "2026-12-24T17:55:43.990443+09:00",
+      "body_sha256": "084dfa37a1d9897018c933b77731f86d4f9a575c4376c915704eff1e6928c165"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
