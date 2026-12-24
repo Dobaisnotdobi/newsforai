@@ -4892,7 +4892,205 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-24-weekly",
+      "category": "기타",
+      "title": "🛠️ 기타 AI 뉴스레터 — ChatGPT 금융 서비스, 기업 검색·데이터 확대 외 8건",
+      "items": [
+        {
+          "event_id": "openai-financial-services-2026-12-22",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-22",
+          "headline": "ChatGPT 금융 서비스, 기업 검색·데이터 확대",
+          "bullets": [
+            "Company Screeners로 조건에 맞는 기업을 찾습니다.",
+            "LSEG 컨센서스와 Grata 비상장 기업 데이터를 추가했습니다.",
+            "Excel·Word·PowerPoint 추가 기능에서 대화 기록·스킬·메모리를 공유하도록 업데이트합니다."
+          ],
+          "conditions": "은행·자산운용사·투자회사 등 금융기관 대상입니다. 기존 Enterprise 고객은 담당팀, 신규 고객은 영업팀에 접근을 요청합니다. 연결 데이터는 기관 구독·권한과 관리자 설정에 따릅니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+              "label": "OpenAI — 금융 서비스 업데이트"
+            }
+          ],
+          "evidence": "Dec22 original tools,datasets and account-team access checked."
+        },
+        {
+          "event_id": "openai-gpt-6-2-cyber-2026-12-21",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-21",
+          "headline": "GPT-6.2 Cyber, Daybreak 승인 고객에 제공",
+          "bullets": [
+            "취약점 발견과 패치·검증을 위한 새 모델을 공개했습니다.",
+            "선정된 Daybreak Red 고객에게 Amazon Bedrock 등을 통해 제공합니다.",
+            "모든 Red 고객에는 보안 업무 거절을 줄인 GPT-6.3 Astra 접근을 추가했습니다."
+          ],
+          "conditions": "선정·검증된 고객 대상입니다. Daybreak Blue는 더 많은 개인·기업을 초대해 GPT-6 Astra·GPT-6.1 Sol을 시험하며, 최신 모델 전체 공개를 의미하지 않습니다.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "label": "OpenAI — GPT-6.2 Cyber·Daybreak"
+            }
+          ],
+          "evidence": "Dec21 original Red/Blue access separation checked; no exploit instructions included."
+        },
+        {
+          "event_id": "anthropic-conjectures-2026-12-17",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-17",
+          "headline": "Claude Conjectures, 생물학 연구 후보와 지원금 공개",
+          "bullets": [
+            "AI가 찾은 후보 중 수백 건을 공개 카탈로그로 제공합니다.",
+            "실험으로 확인되지 않은 추정임을 명시했습니다.",
+            "선정 과제에 현금 $120,000과 별도 Claude 크레딧 $100,000을 제공합니다."
+          ],
+          "conditions": "학술·비영리 기관 소속으로 기관 승인을 받고 Claude Enterprise 또는 Team 접근이 필요합니다. 현금에는 간접비 최대 $20,000이 포함됩니다. 상시 접수하며 1월 첫 주 심사를 시작합니다. 금액은 12월 18일 정정 내용을 반영했습니다.",
+          "sources": [
+            {
+              "url": "https://www.anthropic.com/conjectures",
+              "label": "Anthropic — Claude Conjectures"
+            }
+          ],
+          "evidence": "Dec17 launch and Dec18 grant clarification; research candidates not treated as proven discoveries."
+        },
+        {
+          "event_id": "google-security-oversight-2026-12-21",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-21",
+          "headline": "Google, 에이전트 실행 전 보안 감독 도입",
+          "bullets": [
+            "AI 판단과 보안 규칙·도구를 결합해 행동을 검사합니다.",
+            "위험 행동은 차단하거나 승인을 요청하도록 설계했습니다.",
+            "Google 내부 개발자 작업에 적용 중이라고 밝혔습니다."
+          ],
+          "conditions": "Antigravity Auto mode의 명령 실행·웹 링크 접근과 Gemini 앱 코드 실행에 초기 배포를 시작했습니다. 초기 평가 결과이며 모든 공격을 막는다는 보장은 아닙니다.",
+          "sources": [
+            {
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+              "label": "Google DeepMind — 보안 감독 에이전트"
+            }
+          ],
+          "evidence": "Dec21 original deployment scope checked."
+        },
+        {
+          "event_id": "luma-build-2026-12-21",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-21",
+          "headline": "Luma Build, 창작 도구 제작·공유 앱스토어 출시",
+          "bullets": [
+            "캔버스 안에서 앱을 찾아 실행합니다.",
+            "기존 앱을 복사해 자신의 작업에 맞게 수정합니다.",
+            "자연어로 새 앱을 만들고 스토어에 공유합니다."
+          ],
+          "conditions": "Luma 내부에 출시했으며 초기 앱에 Motion Studio·Blockout Buddy가 포함됩니다. 발표문은 요금제·지역 조건을 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://lumalabs.ai/news/introducing-luma-build",
+              "label": "Luma — Luma Build"
+            }
+          ],
+          "evidence": "Dec21 official markdown original checked."
+        },
+        {
+          "event_id": "openai-intel-mac-support-2026-12-18",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-18",
+          "headline": "ChatGPT·Codex, Intel Mac 공식 지원 종료 예고",
+          "bullets": [
+            "2027년 1월 15일 Intel Mac 공식 지원을 종료합니다.",
+            "ChatGPT 데스크톱·Codex CLI·IDE 확장이 대상입니다.",
+            "기존 설치를 비활성화하지는 않는다고 밝혔습니다."
+          ],
+          "conditions": "조직 관리 기기도 해당합니다. Apple silicon 기기에서 Intel 버전을 사용 중이면 네이티브 버전으로 전환할 수 있습니다. Intel Mac에서도 일반 웹 대화는 계속 이용할 수 있습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Intel Mac 지원 종료 발표",
+              "entry": "2026-12-18 Support for Intel-based Macs ends January 15, 2027"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+              "label": "OpenAI — Intel Mac 지원 안내"
+            }
+          ],
+          "evidence": "Dec18 dated release entry; dedicated help confirms date and installations not disabled."
+        },
+        {
+          "event_id": "openai-dot-meetings-2026-12-22",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-22",
+          "headline": "dot, 회의 전사와 후속 업무 지원",
+          "bullets": [
+            "참석자 동의를 받아 컴퓨터 오디오로 회의를 전사합니다.",
+            "회의 중 비공개로 질문하거나 후속 업무를 맡깁니다.",
+            "종료 후 회의록·할 일을 ChatGPT Space에 저장합니다."
+          ],
+          "conditions": "전 세계 대상 Business·Enterprise의 macOS 앱에 순차 제공합니다. Enterprise는 관리자 활성화가 필요하며 dot이 회의 참가자로 접속하지는 않습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — dot 회의 지원",
+              "entry": "2026-12-22 Your dot can follow along in meetings"
+            }
+          ],
+          "evidence": "Dec22 entry eligibility and consent checked."
+        },
+        {
+          "event_id": "openai-dot-apple-watch-2026-12-17",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-17",
+          "headline": "Apple Watch에서 dot 메시지·통화 지원",
+          "bullets": [
+            "dot 메시지를 읽고 입력·받아쓰기로 답장합니다.",
+            "워치에서 dot과 음성 통화할 수 있습니다.",
+            "아이폰 로그인 후 Wi-Fi·셀룰러로 독립 연결합니다."
+          ],
+          "conditions": "18세 이상 Plus·Pro·Business, 활성 dot, watchOS 26 이상과 최신 아이폰 앱이 필요합니다. Enterprise·Edu·Healthcare·SSO 워크스페이스와 Advanced Account Security 사용 계정은 제외됩니다. 일반 ChatGPT 대화는 지원하지 않습니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — Apple Watch의 dot",
+              "entry": "2026-12-17 Your dot on Apple Watch"
+            }
+          ],
+          "evidence": "Dec17 entry supported plans and exclusions checked."
+        },
+        {
+          "event_id": "openai-iphone-app-connections-2026-12-17",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-17",
+          "headline": "ChatGPT, 아이폰 연락처·미리 알림·홈·알람 연결",
+          "bullets": [
+            "연락처 조회와 미리 알림 생성을 지원합니다.",
+            "홈 기기 제어와 알람 설정을 요청할 수 있습니다.",
+            "ChatGPT 알람은 Alarms 플러그인에서 관리하며 시계 앱에는 표시되지 않습니다."
+          ],
+          "conditions": "아이폰의 Plus·Pro 대상입니다. dot 또는 ChatGPT에 연결을 요청하거나 플러그인 디렉터리에서 권한을 확인합니다.",
+          "sources": [
+            {
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+              "label": "OpenAI — 아이폰 앱 연결",
+              "entry": "2026-12-17 Use Reminders, Contacts, Home and Alarms on iPhone"
+            }
+          ],
+          "evidence": "Dec17 entry explicit plan/platform and alarm limitation checked."
+        }
+      ],
+      "started_at": "2026-12-24T17:56:28.536400+09:00",
+      "body_sha256": "e6b022ddf7d3791fd4d197fea47cbf4f9fbff38b822986818d2a2e482dbe53bf"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
