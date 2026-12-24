@@ -1586,6 +1586,100 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/58"
+    },
+    {
+      "event_id": "anthropic-opus-sonnet-5-6-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "label": "Anthropic — Opus·Sonnet 5.6"
+        }
+      ],
+      "article_source_aliases": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "google-gemini-helium-2026-12-18",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "label": "Google — Gemini Helium 및 12월 23일 추가 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "openai-voyager-gpt-ada-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "label": "OpenAI — Voyager"
+        },
+        {
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "label": "OpenAI — 게임 제작 시연"
+        },
+        {
+          "url": "https://openai.com/index/animating-worlds/",
+          "label": "OpenAI — 애니메이션 시연"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/next-generation-game-development",
+        "https://openai.com/index/animating-worlds"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "openai-gpt-live-1-2-2026-12-18",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "label": "OpenAI — GPT-Live 1.2"
+        }
+      ],
+      "article_source_aliases": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "meta-muse-network-2026-12-21",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "label": "Meta — Muse Network"
+        }
+      ],
+      "article_source_aliases": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "anthropic-ai-research-safeguards-2026-12-18",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "label": "Anthropic — AI 연구 보호조치 확대"
+        }
+      ],
+      "article_source_aliases": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
     }
   ],
   "publications": [
@@ -4404,9 +4498,7 @@
       "confirmed_at": "2026-12-17T11:05:35.664750+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-24-weekly",
       "category": "종합",
@@ -4545,9 +4637,16 @@
         }
       ],
       "started_at": "2026-12-24T17:55:22.054276+09:00",
-      "body_sha256": "ab6921e6ae94e01c9cff1f6a175ae059ecebbb92cdfd0e95f61311a761e0713f"
+      "body_sha256": "ab6921e6ae94e01c9cff1f6a175ae059ecebbb92cdfd0e95f61311a761e0713f",
+      "article_id": "59",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59",
+      "posted_at": "2026-12-24T17:55:25.574138+09:00",
+      "confirmed_at": "2026-12-24T17:55:25.574157+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
