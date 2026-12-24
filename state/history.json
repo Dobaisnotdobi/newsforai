@@ -1680,6 +1680,45 @@
         "https://www.anthropic.com/news/expanding-safeguards-ai-research"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/59"
+    },
+    {
+      "event_id": "higgsfield-anime-studio-2026-12-19",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Anime Studio",
+          "entry": "2026-12-19 Anime Studio"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/60"
+    },
+    {
+      "event_id": "higgsfield-seedance-2-6-2026-12-18",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Seedance 2.6·Flash",
+          "entry": "2026-12-18 Seedance 2.6 and Seedance 2.6 Flash"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/60"
+    },
+    {
+      "event_id": "kling-4-5-preview-platforms-2026-12-14",
+      "revision": "reference-images-2026-12-17",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Kling 참조 모드",
+          "entry": "2026-12-17 Kling 4.5 Preview now generates from reference images"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/60"
     }
   ],
   "publications": [
@@ -4644,9 +4683,7 @@
       "confirmed_at": "2026-12-24T17:55:25.574157+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-24-weekly",
       "category": "영상",
@@ -4719,9 +4756,16 @@
         }
       ],
       "started_at": "2026-12-24T17:55:43.990443+09:00",
-      "body_sha256": "084dfa37a1d9897018c933b77731f86d4f9a575c4376c915704eff1e6928c165"
+      "body_sha256": "084dfa37a1d9897018c933b77731f86d4f9a575c4376c915704eff1e6928c165",
+      "article_id": "60",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/60",
+      "posted_at": "2026-12-24T17:55:46.974878+09:00",
+      "confirmed_at": "2026-12-24T17:55:46.974893+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
