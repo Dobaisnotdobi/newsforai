@@ -1908,6 +1908,19 @@
         "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
       ],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/64"
+    },
+    {
+      "event_id": "higgsfield-genkai-2026-12-26",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — Genkai",
+          "entry": "2026-12-26 Higgsfield Genkai"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/65"
     }
   ],
   "publications": [
@@ -5271,9 +5284,7 @@
       "confirmed_at": "2026-12-31T11:03:51.372303+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-31-weekly",
       "category": "영상",
@@ -5303,9 +5314,16 @@
         }
       ],
       "started_at": "2026-12-31T11:04:11.150041+09:00",
-      "body_sha256": "7a83d287b330c3285aba9a0c8668dd866f97e0a1b8d42ca620c3e81fede2ed6d"
+      "body_sha256": "7a83d287b330c3285aba9a0c8668dd866f97e0a1b8d42ca620c3e81fede2ed6d",
+      "article_id": "65",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/65",
+      "posted_at": "2026-12-31T11:04:13.661785+09:00",
+      "confirmed_at": "2026-12-31T11:04:13.661801+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
