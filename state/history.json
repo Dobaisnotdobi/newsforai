@@ -5323,7 +5323,40 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-31-weekly",
+      "category": "기타",
+      "title": "🛠️ 기타 AI 뉴스레터 — Higgsfield MCP 3.0, 영상·3D·음악 작업을 채팅에서",
+      "items": [
+        {
+          "event_id": "higgsfield-mcp-3-2026-12-26",
+          "revision": "launch",
+          "category": "기타",
+          "announced_on": "2026-12-26",
+          "headline": "Higgsfield MCP 3.0, 영상·3D·음악 작업을 채팅에서",
+          "bullets": [
+            "Editing Room에서 영상을 자르거나 특정 시점의 수정을 요청합니다.",
+            "텍스트·이미지로 3D 모델을 만들고 Meshy로 리깅·애니메이션을 지원합니다.",
+            "ElevenLabs Music v2.5로 3초~10분 음악을 만들며 Video to Music도 제공합니다.",
+            "이미지를 2~9개 레이어로 나누어 요소별로 수정합니다.",
+            "스타일·반복 설정을 Claude·ChatGPT·Supercomputer에서 공유합니다."
+          ],
+          "conditions": "Claude 또는 ChatGPT에 Higgsfield MCP를 연결해 이용합니다. 발표문은 요금제·지역 제한을 별도로 명시하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — MCP 3.0",
+              "entry": "2026-12-26 Higgsfield MCP 3.0"
+            }
+          ],
+          "evidence": "Dec26 changelog integration update kept as a single event across media types to prevent duplicate category posts."
+        }
+      ],
+      "started_at": "2026-12-31T11:04:33.028465+09:00",
+      "body_sha256": "6213923a189a8c90ae9fe51e6b163cc355e61087cb6ae8790e62eca9bd8346bf"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
