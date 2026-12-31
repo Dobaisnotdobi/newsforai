@@ -1894,6 +1894,20 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/62"
+    },
+    {
+      "event_id": "google-gemini-cryptography-safeguards-policy-2026-12-27",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "label": "Google DeepMind — Gemini 보호조치 안내"
+        }
+      ],
+      "article_source_aliases": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+      ],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/64"
     }
   ],
   "publications": [
@@ -5221,9 +5235,7 @@
       "confirmed_at": "2026-12-24T17:56:31.426838+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-31-weekly",
       "category": "종합",
@@ -5252,9 +5264,16 @@
         }
       ],
       "started_at": "2026-12-31T11:03:47.865919+09:00",
-      "body_sha256": "02ff06aa57de89caca629bac5be9fc0673b77d23ff9027e0e5351adde8190a75"
+      "body_sha256": "02ff06aa57de89caca629bac5be9fc0673b77d23ff9027e0e5351adde8190a75",
+      "article_id": "64",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/64",
+      "posted_at": "2026-12-31T11:03:51.372287+09:00",
+      "confirmed_at": "2026-12-31T11:03:51.372303+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
