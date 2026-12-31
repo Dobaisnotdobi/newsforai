@@ -5273,7 +5273,39 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-31-weekly",
+      "category": "영상",
+      "title": "🎬 영상 AI 뉴스레터 — Higgsfield Genkai, 일반 영상을 애니메이션으로 변환",
+      "items": [
+        {
+          "event_id": "higgsfield-genkai-2026-12-26",
+          "revision": "launch",
+          "category": "영상",
+          "announced_on": "2026-12-26",
+          "headline": "Higgsfield Genkai, 일반 영상을 애니메이션으로 변환",
+          "bullets": [
+            "촬영 영상을 애니메이션 스타일로 바꾸는 도구를 출시했습니다.",
+            "최대 10개 참조 이미지와 선택적 프롬프트를 활용합니다.",
+            "원본 음향 유지 또는 새 오디오 생성을 선택합니다.",
+            "Explore의 Recreate는 참조 영상·스타일을 가져오지만 이미지·프롬프트는 가져오지 않습니다."
+          ],
+          "conditions": "최대 44초, 480p·1080p를 지원합니다. Video → Higgsfield Genkai에서 이용하며 요금제·지역 조건은 공지에 명시되지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://higgsfield.ai/creator-hub/changelog",
+              "label": "Higgsfield — Genkai",
+              "entry": "2026-12-26 Higgsfield Genkai"
+            }
+          ],
+          "evidence": "Dated Dec26 changelog: reference count,output limits,audio choices and Recreate exclusions checked."
+        }
+      ],
+      "started_at": "2026-12-31T11:04:11.150041+09:00",
+      "body_sha256": "7a83d287b330c3285aba9a0c8668dd866f97e0a1b8d42ca620c3e81fede2ed6d"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
