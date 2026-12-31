@@ -5223,7 +5223,38 @@
       "visibility": "public"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "issue_id": "2026-12-31-weekly",
+      "category": "종합",
+      "title": "🤖 종합 AI 뉴스레터 — Gemini, 암호 보호를 위한 이용 제한 강화",
+      "items": [
+        {
+          "event_id": "google-gemini-cryptography-safeguards-policy-2026-12-27",
+          "revision": "launch",
+          "category": "종합",
+          "announced_on": "2026-12-27",
+          "headline": "Gemini, 암호 보호를 위한 이용 제한 강화",
+          "bullets": [
+            "널리 쓰이는 암호의 보안을 약화하는 용도를 막기 위한 보호조치 배포를 시작했습니다.",
+            "발표 시점의 적용 모델은 Carbon·Neon입니다.",
+            "방어 목적의 보안 검토와 암호 라이브러리 적용·전환 작업은 계속 지원한다고 밝혔습니다."
+          ],
+          "conditions": "Google은 특정 요청에 한정해 영향을 주도록 설계했다고 설명했습니다. 지역별 배포 일정과 요금 변경은 발표하지 않았습니다.",
+          "outlook": "Generative AI Prohibited Use Policy에 관련 금지 범위를 더 명확히 반영할 예정이라고 밝혔습니다.",
+          "sources": [
+            {
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "label": "Google DeepMind — Gemini 보호조치 안내"
+            }
+          ],
+          "evidence": "Official Dec27 announcement reviewed for policy and rollout scope only; technical cryptanalysis details are not part of this item."
+        }
+      ],
+      "started_at": "2026-12-31T11:03:47.865919+09:00",
+      "body_sha256": "02ff06aa57de89caca629bac5be9fc0673b77d23ff9027e0e5351adde8190a75"
+    }
+  ],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
