@@ -1921,6 +1921,19 @@
       ],
       "article_source_aliases": [],
       "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/65"
+    },
+    {
+      "event_id": "higgsfield-mcp-3-2026-12-26",
+      "revision": "launch",
+      "sources": [
+        {
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "label": "Higgsfield — MCP 3.0",
+          "entry": "2026-12-26 Higgsfield MCP 3.0"
+        }
+      ],
+      "article_source_aliases": [],
+      "article_url": "https://cafe.naver.com/f-e/cafes/31813012/articles/66"
     }
   ],
   "publications": [
@@ -5321,9 +5334,7 @@
       "confirmed_at": "2026-12-31T11:04:13.661801+09:00",
       "recovered": false,
       "visibility": "public"
-    }
-  ],
-  "pending": [
+    },
     {
       "issue_id": "2026-12-31-weekly",
       "category": "기타",
@@ -5354,9 +5365,16 @@
         }
       ],
       "started_at": "2026-12-31T11:04:33.028465+09:00",
-      "body_sha256": "6213923a189a8c90ae9fe51e6b163cc355e61087cb6ae8790e62eca9bd8346bf"
+      "body_sha256": "6213923a189a8c90ae9fe51e6b163cc355e61087cb6ae8790e62eca9bd8346bf",
+      "article_id": "66",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/66",
+      "posted_at": "2026-12-31T11:04:35.596328+09:00",
+      "confirmed_at": "2026-12-31T11:04:35.596344+09:00",
+      "recovered": false,
+      "visibility": "public"
     }
   ],
+  "pending": [],
   "reconciliations": [
     {
       "checked_at": "2026-11-06T00:16:40.392Z",
